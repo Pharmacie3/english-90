@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>English 90 · Inglés en 3 Meses</title>
+
+  <!-- Soporte nativo PWA en iPhone e iPad -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="English 90" />
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d111a" media="(prefers-color-scheme: dark)" />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./src/styles/app.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <div class="boot-loader">Cargando tu programa de 90 días...</div>
+  </div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

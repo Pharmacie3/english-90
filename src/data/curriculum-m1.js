@@ -1,0 +1,1695 @@
+/**
+ * Mes 1 (Días 1–30): Cimientos y Supervivencia (A1 -> A2)
+ * Semanas 1 a 4
+ */
+export const DAYS_M1 = [
+  {
+    day: 1, month: 1, week: 1, level: 'A1',
+    title: 'Presentaciones y verbo To Be',
+    focus: 'Presentarte con naturalidad y dar datos básicos sin omitir el sujeto',
+    grammar: {
+      topic: 'Verbo To Be (am / is / are) y pronombres',
+      rule: 'En inglés siempre se escribe y se dice el sujeto (I, you, he, she, it, we, they). La edad, el hambre o la profesión usan "to be", nunca "have".',
+      pattern: 'Sujeto + am / is / are + complemento',
+      contrast: [
+        { bad: 'I have 34 years.', good: 'I am 34 years old.', note: 'La edad va siempre con "to be".' },
+        { bad: 'Is very nice.', good: 'It is very nice.', note: 'Nunca omitas "It" al hablar de algo.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cómo dices correctamente "Tengo mucha hambre"?',
+          options: ['I have very hungry.', 'I am very hungry.', 'Am very hungry.'],
+          answer: 1,
+          explain: 'Estados como hungry, thirsty, cold o tired usan "am / is / are".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "No soy de Madrid, soy de Valencia."',
+          targetEn: "I'm not from Madrid, I'm from Valencia.",
+          distractors: ['have', 'is', 'no'],
+          explain: 'Para negar con I usamos "I’m not", nunca "I no am".',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd1_v1', en: 'Nice to meet you', es: 'Encantado/a de conocerte', phon: 'nais tu miit iu', exEn: 'Hi, I’m Alex. Nice to meet you!', exEs: 'Hola, soy Alex. ¡Encantado de conocerte!' },
+      { id: 'd1_v2', en: 'I’m from...', es: 'Soy de...', phon: 'aim from', exEn: 'I’m from Seville, in Spain.', exEs: 'Soy de Sevilla, en España.' },
+      { id: 'd1_v3', en: 'How are you doing?', es: '¿Cómo estás? / ¿Qué tal?', phon: 'jau ar iu du-in', exEn: 'Hey Sara, how are you doing today?', exEs: 'Hola Sara, ¿qué tal estás hoy?' },
+      { id: 'd1_v4', en: 'Pretty good, thanks', es: 'Bastante bien, gracias', phon: 'priti gud zanks', exEn: 'I’m pretty good, thanks! And you?', exEs: 'Bastante bien, ¡gracias! ¿Y tú?' },
+      { id: 'd1_v5', en: 'What do you do?', es: '¿A qué te dedicas?', phon: 'wat du iu du', exEn: 'I work in a pharmacy. What do you do?', exEs: 'Trabajo en una farmacia. ¿A qué te dedicas?' },
+    ],
+    video: {
+      title: 'Primer saludo en una cafetería',
+      context: 'Dos personas comparten mesa y se presentan por primera vez.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'english greetings introductions beginner conversation video',
+      lines: [
+        { spk: 'Emma', en: 'Hi! Is this seat free?', es: '¡Hola! ¿Está libre este asiento?' },
+        { spk: 'Leo', en: 'Yes, it is. Please sit down. I’m Leo.', es: 'Sí, lo está. Siéntate por favor. Soy Leo.' },
+        { spk: 'Emma', en: 'Thanks! I’m Emma. Are you from London?', es: '¡Gracias! Soy Emma. ¿Eres de Londres?' },
+        { spk: 'Leo', en: 'No, I’m from Spain, actually. Nice to meet you!', es: 'No, en realidad soy de España. ¡Encantado!' },
+      ],
+      quiz: {
+        questionEs: 'Según el vídeo, ¿de dónde es Leo?',
+        options: ['De Londres', 'De España', 'De Italia'],
+        answer: 1,
+        explain: 'Leo responde: "No, I’m from Spain, actually."',
+      },
+    },
+    challenge: 'Di en voz alta durante 30 segundos quién eres, de dónde eres y cómo estás hoy usando "I’m...".',
+  },
+  {
+    day: 2, month: 1, week: 1, level: 'A1',
+    title: 'Preguntas rápidas con To Be',
+    focus: 'Hacer preguntas invirtiendo el verbo y responder con respuestas cortas naturales',
+    grammar: {
+      topic: 'Preguntas sí/no y Wh- con To Be',
+      rule: 'Para preguntar con To Be simplemente pasa am/is/are delante del sujeto. Al responder "Sí", nunca contraigas al final: "Yes, I am." (no "Yes, I’m").',
+      pattern: '(Wh-) + Am / Is / Are + sujeto + complemento?',
+      contrast: [
+        { bad: 'You are ready?', good: 'Are you ready?', note: 'En inglés el verbo sube delante en la pregunta.' },
+        { bad: 'Yes, I’m.', good: 'Yes, I am.', note: 'La respuesta corta afirmativa nunca se contrae.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Si alguien pregunta "Are you tired?", ¿qué respuesta corta es correcta?',
+          options: ['Yes, I’m.', 'Yes, I am.', 'Yes, am I.'],
+          answer: 1,
+          explain: 'Siempre "Yes, I am." sin contracción al final.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Dónde está la estación de tren?"',
+          targetEn: 'Where is the train station?',
+          distractors: ['are', 'does', 'it'],
+          explain: 'Where + is + singular noun ("the train station").',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd2_v1', en: 'Are you ready?', es: '¿Estás listo/a?', phon: 'ar iu redi', exEn: 'Are you ready to order now?', exEs: '¿Están listos para pedir ya?' },
+      { id: 'd2_v2', en: 'Where is...?', es: '¿Dónde está...?', phon: 'wer is', exEn: 'Excuse me, where is the nearest pharmacy?', exEs: 'Disculpe, ¿dónde está la farmacia más cercana?' },
+      { id: 'd2_v3', en: 'How much is it?', es: '¿Cuánto cuesta?', phon: 'jau mach is it', exEn: 'I like this jacket. How much is it?', exEs: 'Me gusta esta chaqueta. ¿Cuánto cuesta?' },
+      { id: 'd2_v4', en: 'I’m not sure', es: 'No estoy seguro/a', phon: 'aim not shur', exEn: 'I’m not sure if the shop is open.', exEs: 'No estoy seguro de si la tienda está abierta.' },
+      { id: 'd2_v5', en: 'Excuse me', es: 'Disculpe / Con permiso', phon: 'ikskius mi', exEn: 'Excuse me, is this the right bus?', exEs: 'Disculpe, ¿es este el autobús correcto?' },
+    ],
+    video: {
+      title: 'Preguntando en la recepción de un hotel',
+      context: 'Un viajero confirma su reserva y pregunta dónde está el ascensor.',
+      settingIcon: 'travel',
+      youtubeQuery: 'hotel check in beginner english dialogue video',
+      lines: [
+        { spk: 'Guest', en: 'Excuse me, is my room ready?', es: 'Disculpe, ¿está lista mi habitación?' },
+        { spk: 'Clerk', en: 'Yes, it is! Room 304 on the third floor.', es: '¡Sí, lo está! Habitación 304 en la tercera planta.' },
+        { spk: 'Guest', en: 'Great. Where is the elevator, please?', es: 'Genial. ¿Dónde está el ascensor, por favor?' },
+        { spk: 'Clerk', en: 'It’s right behind you, on the left.', es: 'Está justo detrás de usted, a la izquierda.' },
+      ],
+      quiz: {
+        questionEs: '¿Dónde está el ascensor según el recepcionista?',
+        options: ['En la tercera planta', 'Detrás del huésped, a la izquierda', 'Al lado de la puerta de salida'],
+        answer: 1,
+        explain: 'Dice: "It’s right behind you, on the left."'
+      },
+    },
+    challenge: 'Formula en voz alta 3 preguntas rápidas mirando tu habitación: "Where is my...?", "Is this...?".',
+  },
+  {
+    day: 3, month: 1, week: 1, level: 'A1',
+    title: 'Los 5 sonidos trampa del inglés',
+    focus: 'Diferenciar vocales cortas/largas y el sonido TH, V y H aspirada',
+    grammar: {
+      topic: 'Fonética práctica para hispanohablantes',
+      rule: 'En inglés hay sonidos que cambian el significado: V vibrando el labio (very ≠ berry), H como un suspiro suave (house ≠ ouse), y vocal corta vs larga (ship ≠ sheep).',
+      pattern: 'TH suave (/θ/ como z española: think) · TH sonora (/ð/: this, the)',
+      contrast: [
+        { bad: 'Bery good (con B)', good: 'Very good (labio inferior bajo dientes)', note: 'La V inglesa vibra, no suena como B.' },
+        { bad: 'Espanich / eschool', good: 'Spanish / school (sin E delante)', note: 'Empieza directo con "Sss...", sin vocal inicial.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Qué palabra empieza con una H aspirada suave (como exhalar aire)?',
+          options: ['hour', 'happy', 'honest'],
+          answer: 1,
+          explain: 'En "happy" la H suena suave; en "hour" y "honest" es muda.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Esta escuela es muy especial."',
+          targetEn: 'This school is very special.',
+          distractors: ['eschool', 'bery', 'are'],
+          explain: 'Practica pronunciar school y special sin añadir una "e" delante.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd3_v1', en: 'Think about it', es: 'Piénsalo', phon: 'zink abaut it', exEn: 'Take your time and think about it.', exEs: 'Tómate tu tiempo y piénsalo.' },
+      { id: 'd3_v2', en: 'Very important', es: 'Muy importante', phon: 'veri impórtant', exEn: 'Pronunciation is very important early on.', exEs: 'La pronunciación es muy importante al principio.' },
+      { id: 'd3_v3', en: 'Speak slowly', es: 'Hablar despacio', phon: 'spiik slóuli', exEn: 'Could you speak slowly, please?', exEs: '¿Podrías hablar despacio, por favor?' },
+      { id: 'd3_v4', en: 'Start right now', es: 'Empezar ahora mismo', phon: 'start rait nau', exEn: 'Let’s start right now with five minutes.', exEs: 'Empecemos ahora mismo con cinco minutos.' },
+      { id: 'd3_v5', en: 'That’s clear', es: 'Eso queda claro', phon: 'dats kliar', exEn: 'Thanks for explaining, that’s clear now.', exEs: 'Gracias por explicarlo, ya queda claro.' },
+    ],
+    video: {
+      title: 'Pidiendo que repitan despacio',
+      context: 'Un estudiante habla con una dependienta británica y controla el ritmo.',
+      settingIcon: 'shop',
+      youtubeQuery: 'english pronunciation th sound and s blends lesson video',
+      lines: [
+        { spk: 'Sam', en: 'Sorry, could you speak a little more slowly?', es: 'Perdone, ¿podría hablar un poco más despacio?' },
+        { spk: 'Clerk', en: 'Of course! This product is thirty-three pounds.', es: '¡Por supuesto! Este producto cuesta treinta y tres libras.' },
+        { spk: 'Sam', en: 'Thirty-three. Got it! Does it start working fast?', es: 'Treinta y tres. ¡Entendido! ¿Empieza a hacer efecto rápido?' },
+        { spk: 'Clerk', en: 'Yes, it’s very effective from the first day.', es: 'Sí, es muy eficaz desde el primer día.' },
+      ],
+      quiz: {
+        questionEs: '¿Cuánto cuesta el producto en el vídeo?',
+        options: ['13 libras', '30 libras', '33 libras'],
+        answer: 2,
+        explain: 'Dice: "This product is thirty-three pounds."'
+      },
+    },
+    challenge: 'Graba tu voz en el Laboratorio diciendo: "This school is very special" y escucha la diferencia entre V y B.',
+  },
+  {
+    day: 4, month: 1, week: 1, level: 'A1',
+    title: 'Artículos a / an / the y plurales',
+    focus: 'Elegir a/an según el sonido y evitar poner "the" delante de conceptos generales',
+    grammar: {
+      topic: 'Artículos definidos e indefinidos',
+      rule: 'Usa "a" ante sonido consonante y "an" ante sonido vocal (an hour, a university). No uses "the" al hablar de cosas en general ("I like coffee", no "the coffee").',
+      pattern: 'a + consonante | an + vocal | Ø (sin artículo) para plurales/incontables generales',
+      contrast: [
+        { bad: 'I like the music and the coffee.', good: 'I like music and coffee.', note: 'Gustos generales van sin "the".' },
+        { bad: 'She is doctor.', good: 'She is a doctor.', note: 'Profesiones en singular siempre llevan a/an.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la frase natural en inglés:',
+          options: ['Wait a hour, please.', 'Wait an hour, please.', 'Wait hour, please.'],
+          answer: 1,
+          explain: '"Hour" empieza con sonido vocal /au/, por eso lleva "an".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Mi hermana es ingeniera en Dublín."',
+          targetEn: 'My sister is an engineer in Dublin.',
+          distractors: ['a', 'the', 'are'],
+          explain: 'Profesión + vocal ("engineer") requiere "an".',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd4_v1', en: 'An hour ago', es: 'Hace una hora', phon: 'an auer agou', exEn: 'The train left an hour ago.', exEs: 'El tren salió hace una hora.' },
+      { id: 'd4_v2', en: 'A piece of advice', es: 'Un consejo', phon: 'a piis ov advais', exEn: 'Let me give you a piece of advice.', exEs: 'Déjame darte un consejo.' },
+      { id: 'd4_v3', en: 'At the moment', es: 'En este momento', phon: 'at de moument', exEn: 'I’m busy at the moment.', exEs: 'Estoy ocupado en este momento.' },
+      { id: 'd4_v4', en: 'People are friendly', es: 'La gente es amable', phon: 'pipol ar frendli', exEn: 'People here are really friendly.', exEs: 'La gente aquí es muy amable.' },
+      { id: 'd4_v5', en: 'On the table', es: 'Sobre la mesa', phon: 'on de teibol', exEn: 'Your keys are on the table.', exEs: 'Tus llaves están sobre la mesa.' },
+    ],
+    video: {
+      title: 'Conversación sobre gustos y trabajo',
+      context: 'Dos compañeros nuevos hablan durante un descanso.',
+      settingIcon: 'office',
+      youtubeQuery: 'a an the articles beginner english video dialogue',
+      lines: [
+        { spk: 'Nora', en: 'Do you like coffee or tea in the morning?', es: '¿Te gusta el café o el té por la mañana?' },
+        { spk: 'Paul', en: 'I love coffee! Without sugar, usually.', es: '¡Me encanta el café! Normalmente sin azúcar.' },
+        { spk: 'Nora', en: 'Same here. By the way, are you an architect?', es: 'Igual que yo. Por cierto, ¿eres arquitecto?' },
+        { spk: 'Paul', en: 'No, I’m a designer. I work on the second floor.', es: 'No, soy diseñador. Trabajo en la segunda planta.' },
+      ],
+      quiz: {
+        questionEs: '¿A qué se dedica Paul?',
+        options: ['Es arquitecto', 'Es diseñador', 'Es ingeniero'],
+        answer: 1,
+        explain: 'Paul aclara: "No, I’m a designer."'
+      },
+    },
+    challenge: 'Nombra en voz alta 5 objetos a tu alrededor usando "a" o "an" correctamente ("a laptop, an apple...").',
+  },
+  {
+    day: 5, month: 1, week: 1, level: 'A1',
+    title: 'Números, precios y la hora',
+    focus: 'Entender precios rápido y decir horarios de citas o vuelos sin dudar',
+    grammar: {
+      topic: 'Números (-teen vs -ty), dinero y horas',
+      rule: 'Diferencia clave de acento: thirteen (13, acento al final) vs thirty (30, acento al principio). Para la hora funciona igual en digital: "It’s ten fifteen" (10:15) o "a quarter past ten".',
+      pattern: 'It’s + hora + minutos | It’s + cantidad + euros / dollars / pounds',
+      contrast: [
+        { bad: 'Are the three and a half.', good: 'It’s three thirty.', note: 'La hora siempre empieza con "It’s".' },
+        { bad: 'Costs twenty euros.', good: 'It costs twenty euros.', note: 'Siempre sujeto "It" delante de costs/is.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cómo dices las 8:45 de forma clara y rápida?',
+          options: ['It’s eight forty-five.', 'Are eight forty-five.', 'It’s forty-five eight.'],
+          answer: 0,
+          explain: 'La forma digital ("eight forty-five") es universal y se entiende siempre.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "La reunión es a las diez y media."',
+          targetEn: 'The meeting is at ten thirty.',
+          distractors: ['on', 'in', 'are'],
+          explain: 'Las horas exactas siempre llevan la preposición "at".',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd5_v1', en: 'What time is it?', es: '¿Qué hora es?', phon: 'wat taim is it', exEn: 'Sorry, what time is it right now?', exEs: 'Perdón, ¿qué hora es ahora mismo?' },
+      { id: 'd5_v2', en: 'At half past nine', es: 'A las nueve y media', phon: 'at jaf past nain', exEn: 'The pharmacy opens at half past nine.', exEs: 'La farmacia abre a las nueve y media.' },
+      { id: 'd5_v3', en: 'Fifty vs Fifteen', es: '50 frente a 15', phon: 'fifti / fiftiin', exEn: 'That will be fifteen dollars and fifty cents.', exEs: 'Serán quince dólares con cincuenta centavos.' },
+      { id: 'd5_v4', en: 'In cash or by card?', es: '¿En efectivo o con tarjeta?', phon: 'in kash or bai kard', exEn: 'Would you like to pay in cash or by card?', exEs: '¿Quiere pagar en efectivo o con tarjeta?' },
+      { id: 'd5_v5', en: 'Here is your receipt', es: 'Aquí tiene su recibo', phon: 'jiar is ior risiit', exEn: 'Thank you, here is your receipt.', exEs: 'Gracias, aquí tiene su recibo.' },
+    ],
+    video: {
+      title: 'Pagando en la caja de una tienda',
+      context: 'El cliente pregunta el precio total y la hora de cierre.',
+      settingIcon: 'shop',
+      youtubeQuery: 'telling time and prices in english beginner video',
+      lines: [
+        { spk: 'Buyer', en: 'Hi, how much are these two notebooks?', es: 'Hola, ¿cuánto cuestan estos dos cuadernos?' },
+        { spk: 'Seller', en: 'They’re fourteen euros in total. Cash or card?', es: 'Son catorce euros en total. ¿Efectivo o tarjeta?' },
+        { spk: 'Buyer', en: 'By card, please. Oh, what time do you close today?', es: 'Con tarjeta, por favor. Ah, ¿a qué hora cierran hoy?' },
+        { spk: 'Seller', en: 'We close at eight thirty tonight. Here’s your receipt!', es: 'Cerramos a las ocho y media esta noche. ¡Aquí tiene su ticket!' },
+      ],
+      quiz: {
+        questionEs: '¿Cómo paga el cliente y a qué hora cierra la tienda?',
+        options: ['En efectivo · a las 8:00', 'Con tarjeta · a las 8:30', 'Con tarjeta · a las 9:30'],
+        answer: 1,
+        explain: 'Dice "By card, please" y la vendedora responde "We close at eight thirty".'
+      },
+    },
+    challenge: 'Mira la hora en tu iPhone cada vez que suene una notificación hoy y dila en inglés en voz alta.',
+  },
+  {
+    day: 6, month: 1, week: 1, level: 'A1',
+    title: 'Posesivos y familia (my, your, ’s)',
+    focus: 'Expresar pertenencia con adjetivos posesivos y el genitivo sajón (’s)',
+    grammar: {
+      topic: 'Posesivos (my, your, his, her, our, their) y ’s',
+      rule: 'En inglés no se dice "the house of my brother", se invierte con ’s: "my brother’s house". Y ojo: "his" = de él, "her" = de ella (el género depende del dueño, no del objeto).',
+      pattern: 'Dueño + ’s + cosa | my / his / her / our / their + sustantivo',
+      contrast: [
+        { bad: 'The car of Maria is red.', good: 'Maria’s car is red.', note: 'Usa ’s para personas.' },
+        { bad: 'Juan is with her mother.', good: 'Juan is with his mother.', note: 'Madre de Juan (hombre) → "his".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Si hablas de la oficina de Laura (ella), ¿cómo dices "su oficina"?',
+          options: ['his office', 'her office', 'she office'],
+          answer: 1,
+          explain: 'Para poseedora mujer usamos "her".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "El teléfono de mi amigo está roto."',
+          targetEn: "My friend's phone is broken.",
+          distractors: ['of', 'her', 'are'],
+          explain: 'Dueño ("My friend") + ’s + objeto ("phone").',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd6_v1', en: 'My wife / My husband', es: 'Mi esposa / Mi marido', phon: 'mai waif / mai jasband', exEn: 'This is my wife’s favorite restaurant.', exEs: 'Este es el restaurante favorito de mi mujer.' },
+      { id: 'd6_v2', en: 'Their kids', es: 'Sus hijos (de ellos)', phon: 'deir kids', exEn: 'Their kids go to a bilingual school.', exEs: 'Sus hijos van a un colegio bilingüe.' },
+      { id: 'd6_v3', en: 'Whose is this?', es: '¿De quién es esto?', phon: 'juus is dis', exEn: 'Whose bag is this on the chair?', exEs: '¿De quién es este bolso en la silla?' },
+      { id: 'd6_v4', en: 'A colleague of mine', es: 'Un compañero mío', phon: 'a koliig ov main', exEn: 'Mark is a colleague of mine from Madrid.', exEs: 'Mark es un compañero mío de Madrid.' },
+      { id: 'd6_v5', en: 'At my parents’ house', es: 'En casa de mis padres', phon: 'at mai pérents jaus', exEn: 'We have lunch at my parents’ house on Sundays.', exEs: 'Comemos en casa de mis padres los domingos.' },
+    ],
+    video: {
+      title: 'Hablando de familia y compañeros',
+      context: 'Dos amigos enseñan fotos en el móvil.',
+      settingIcon: 'home',
+      youtubeQuery: 'english possessive adjectives and apostrophe s video',
+      lines: [
+        { spk: 'Ana', en: 'Look, this is a photo of my brother’s wedding.', es: 'Mira, esta es una foto de la boda de mi hermano.' },
+        { spk: 'Tom', en: 'Oh, nice! And is that his wife next to him?', es: '¡Oh, qué bonita! ¿Y esa es su mujer a su lado?' },
+        { spk: 'Ana', en: 'Yes, her name is Claire. She’s Irish.', es: 'Sí, se llama Claire. Es irlandesa.' },
+        { spk: 'Tom', en: 'Lovely! My sister’s husband is from Dublin too.', es: '¡Qué bien! El marido de mi hermana también es de Dublín.' },
+      ],
+      quiz: {
+        questionEs: '¿De dónde es el cuñado de Tom (el marido de su hermana)?',
+        options: ['De Londres', 'De Dublín', 'De Madrid'],
+        answer: 1,
+        explain: 'Tom dice: "My sister’s husband is from Dublin too."'
+      },
+    },
+    challenge: 'Describe en voz alta 3 pertenencias de familiares usando ’s ("My brother’s car...", "My mother’s phone...").',
+  },
+  {
+    day: 7, month: 1, week: 1, level: 'A1',
+    title: 'Repaso y Test Semana 1',
+    focus: 'Consolidar To Be, artículos, números, posesivos y pronunciación base',
+    grammar: {
+      topic: 'Checkpoint Semana 1',
+      rule: 'Revisa los pilares de la semana: sujeto obligatorio ("It is..."), edad/estados con "to be", "an" ante sonido vocal, horas con "at" y posesión con "’s".',
+      pattern: 'Sujeto + am/is/are | Wh- + am/is/are + sujeto? | Dueño + ’s',
+      contrast: [
+        { bad: 'I have 40 years and is late.', good: 'I am 40 years old and it is late.', note: 'Dos fallos clásicos resueltos en una frase.' },
+        { bad: 'The office of my boss.', good: 'My boss’s office.', note: 'Genitivo sajón natural.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Qué frase es 100% correcta?',
+          options: ['She is a honest person.', 'Her name is Elena and she is an architect.', 'Is half past ten now.'],
+          answer: 1,
+          explain: 'Honest lleva "an", "Is half past ten" falta "It", y la opción B es perfecta.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Disculpe, ¿cuánto cuesta el bolso de Sarah?"',
+          targetEn: "Excuse me, how much is Sarah's bag?",
+          distractors: ['are', 'of', 'cost'],
+          explain: 'How much is + dueño’s + objeto.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd7_v1', en: 'By the way', es: 'Por cierto', phon: 'bai de wei', exEn: 'By the way, are you free at five?', exEs: 'Por cierto, ¿estás libre a las cinco?' },
+      { id: 'd7_v2', en: 'Sounds good!', es: '¡Suena bien! / ¡Me parece bien!', phon: 'saunds gud', exEn: 'Coffee at ten? Sounds good!', exEs: '¿Café a las diez? ¡Me parece bien!' },
+      { id: 'd7_v3', en: 'No problem at all', es: 'Ningún problema en absoluto', phon: 'nou próblem at ol', exEn: 'Thanks for waiting! — No problem at all.', exEs: '¡Gracias por esperar! — Ningún problema.' },
+      { id: 'd7_v4', en: 'See you tomorrow', es: 'Hasta mañana', phon: 'sii iu tumorou', exEn: 'Have a great evening, see you tomorrow!', exEs: '¡Que tengas buena tarde, hasta mañana!' },
+      { id: 'd7_v5', en: 'Take care', es: 'Cuídate', phon: 'teik ker', exEn: 'Bye! Take care on your trip.', exEs: '¡Adiós! Cuídate en el viaje.' },
+    ],
+    video: {
+      title: 'Despedida y cita para mañana',
+      context: 'Dos amigos cierran una charla en la calle y quedan para el día siguiente.',
+      settingIcon: 'street',
+      youtubeQuery: 'english beginner conversation weekly review dialogue',
+      lines: [
+        { spk: 'Mia', en: 'Well, it’s seven fifteen. I’m late for dinner!', es: 'Bueno, son las siete y cuarto. ¡Llego tarde a cenar!' },
+        { spk: 'Dan', en: 'No problem at all. Are you free tomorrow morning?', es: 'Ningún problema. ¿Estás libre mañana por la mañana?' },
+        { spk: 'Mia', en: 'Yes, I am! At ten thirty in my office?', es: '¡Sí! ¿A las diez y media en mi oficina?' },
+        { spk: 'Dan', en: 'Sounds good! Take care and see you tomorrow.', es: '¡Suena bien! Cuídate y hasta mañana.' },
+      ],
+      quiz: {
+        questionEs: '¿Dónde y a qué hora quedan para el día siguiente?',
+        options: ['A las 7:15 en la cafetería', 'A las 10:30 en la oficina de Mia', 'A las 10:30 en casa de Dan'],
+        answer: 1,
+        explain: 'Mia propone: "At ten thirty in my office?" y Dan acepta.'
+      },
+    },
+    challenge: 'Haz hoy una sesión completa en la pestaña Vocabulario (SRS) para fijar las 35 expresiones de la Semana 1.',
+  },
+  {
+    day: 8, month: 1, week: 2, level: 'A1',
+    title: 'Presente simple: rutinas diarias',
+    focus: 'Hablar de hábitos diarios sin olvidar la -S en tercera persona (he/she/it)',
+    grammar: {
+      topic: 'Presente simple afirmativo',
+      rule: 'Usa presente simple para rutinas, horarios y verdades generales. Con he, she, it añade -s o -es al verbo (works, goes, has).',
+      pattern: 'I/You/We/They + verbo | He/She/It + verbo-s',
+      contrast: [
+        { bad: 'She work in a hospital.', good: 'She works in a hospital.', note: 'En tercera persona singular siempre va la -s.' },
+        { bad: 'He haves a car.', good: 'He has a car.', note: '"Have" cambia a "has" con he/she/it.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la frase correcta:',
+          options: ['My brother wake up at seven.', 'My brother wakes up at seven.', 'My brother waking up at seven.'],
+          answer: 1,
+          explain: 'My brother = he → lleva -s ("wakes up").',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Normalmente tomo café antes del trabajo."',
+          targetEn: 'I usually have coffee before work.',
+          distractors: ['has', 'am', 'taking'],
+          explain: 'Para desayunar/tomar café en inglés se usa "have coffee" (o drink).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd8_v1', en: 'Wake up', es: 'Despertarse', phon: 'weik ap', exEn: 'I wake up at seven every weekday.', exEs: 'Me despierto a las siete todos los días laborables.' },
+      { id: 'd8_v2', en: 'Get ready', es: 'Prepararse / arreglarse', phon: 'get redi', exEn: 'It takes me twenty minutes to get ready.', exEs: 'Tardo veinte minutos en prepararme.' },
+      { id: 'd8_v3', en: 'Go to work', es: 'Ir a trabajar', phon: 'gou tu werk', exEn: 'She goes to work by metro.', exEs: 'Ella va a trabajar en metro.' },
+      { id: 'd8_v4', en: 'Have lunch', es: 'Comer / almorzar', phon: 'jav lanch', exEn: 'We usually have lunch around two.', exEs: 'Normalmente comemos sobre las dos.' },
+      { id: 'd8_v5', en: 'Go to bed', es: 'Irse a la cama / acostarse', phon: 'gou tu bed', exEn: 'I try to go to bed before eleven.', exEs: 'Intento acostarme antes de las once.' },
+    ],
+    video: {
+      title: 'La rutina de un día normal',
+      context: 'Una compañera cuenta cómo organiza su día entre trabajo y ejercicio.',
+      settingIcon: 'home',
+      youtubeQuery: 'daily routine present simple english listening video',
+      lines: [
+        { spk: 'Hugo', en: 'You always look energetic! What’s your morning routine?', es: '¡Siempre pareces con energía! ¿Cuál es tu rutina de mañana?' },
+        { spk: 'Kate', en: 'I wake up at six thirty and go for a quick walk.', es: 'Me despierto a las seis y media y doy un paseo rápido.' },
+        { spk: 'Hugo', en: 'Nice! What time does your workday start?', es: '¡Genial! ¿A qué hora empieza tu jornada laboral?' },
+        { spk: 'Kate', en: 'It starts at nine, and my husband takes our kids to school.', es: 'Empieza a las nueve, y mi marido lleva a nuestros hijos al cole.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué hace Kate justo después de despertarse?',
+        options: ['Lleva a los niños al cole', 'Da un paseo rápido', 'Empieza a trabajar'],
+        answer: 1,
+        explain: 'Dice: "I wake up at six thirty and go for a quick walk."'
+      },
+    },
+    challenge: 'Narra tus 4 acciones clave de la mañana en voz alta en presente simple.',
+  },
+  {
+    day: 9, month: 1, week: 2, level: 'A1',
+    title: 'Negar y preguntar con Do / Does',
+    focus: 'Dominar don’t / doesn’t y Do you...? / Does he...? sin errores',
+    grammar: {
+      topic: 'Auxiliares Do y Does en Presente Simple',
+      rule: 'Nunca niegues verbos normales con "no" ("I no like" ❌). Usa don’t (I/you/we/they) o doesn’t (he/she/it). Cuando aparece "does" o "doesn’t", el verbo principal pierde la -s.',
+      pattern: 'Do / Does + sujeto + verbo base? | Sujeto + don’t / doesn’t + verbo base',
+      contrast: [
+        { bad: 'She doesn’t works today.', good: 'She doesn’t work today.', note: 'La -s ya va en "doesn’t", no en el verbo.' },
+        { bad: 'Do you have time? — Yes, I have.', good: 'Do you have time? — Yes, I do.', note: 'En respuesta corta responde con "do / does".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la pregunta correcta:',
+          options: ['Does your sister lives in Paris?', 'Does your sister live in Paris?', 'Is your sister live in Paris?'],
+          answer: 1,
+          explain: 'Con "Does", el verbo vuelve a su forma base ("live").',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Él no come carne."',
+          targetEn: "He doesn't eat meat.",
+          distractors: ['don’t', 'eats', 'no'],
+          explain: 'He + doesn’t + verbo base (eat).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd9_v1', en: 'I don’t mind', es: 'No me importa / me da igual', phon: 'ai dount maind', exEn: 'Tea or coffee? — I don’t mind, either is fine.', exEs: '¿Té o café? — Me da igual, cualquiera está bien.' },
+      { id: 'd9_v2', en: 'I don’t know yet', es: 'Todavía no lo sé', phon: 'ai dount nou iet', exEn: 'I don’t know yet what time we leave.', exEs: 'Todavía no sé a qué hora salimos.' },
+      { id: 'd9_v3', en: 'Does it work?', es: '¿Funciona?', phon: 'das it werk', exEn: 'Does this charging cable work?', exEs: '¿Funciona este cable de carga?' },
+      { id: 'd9_v4', en: 'Do you need help?', es: '¿Necesitas ayuda?', phon: 'du iu niid jelp', exEn: 'Do you need help with those bags?', exEs: '¿Necesitas ayuda con esas bolsas?' },
+      { id: 'd9_v5', en: 'It depends', es: 'Depende', phon: 'it dipends', exEn: 'Do you work on Saturdays? — It depends.', exEs: '¿Trabajas los sábados? — Depende.' },
+    ],
+    video: {
+      title: 'Comprobando horarios en la farmacia',
+      context: 'Un cliente pregunta si una tienda abre los domingos y si tienen un artículo.',
+      settingIcon: 'health',
+      youtubeQuery: 'do does questions beginner english video dialogue',
+      lines: [
+        { spk: 'Client', en: 'Excuse me, do you open on Sundays?', es: 'Disculpe, ¿abren los domingos?' },
+        { spk: 'Staff', en: 'No, we don’t. Only from Monday to Saturday.', es: 'No, no abrimos. Solo de lunes a sábado.' },
+        { spk: 'Client', en: 'Okay, and does this sunscreen work for kids?', es: 'Vale, ¿y este protector solar sirve para niños?' },
+        { spk: 'Staff', en: 'Yes, it does. It’s gentle and fragrance-free.', es: 'Sí, sirve. Es suave y sin perfume.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué días abre el establecimiento del vídeo?',
+        options: ['Todos los días', 'De lunes a sábado', 'Solo domingos'],
+        answer: 1,
+        explain: 'Responde: "No, we don’t. Only from Monday to Saturday."'
+      },
+    },
+    challenge: 'Convierte 3 afirmaciones tuyas en preguntas con "Do you...?" y respóndelas con "Yes, I do / No, I don’t".',
+  },
+  {
+    day: 10, month: 1, week: 2, level: 'A1',
+    title: 'Preguntas clave (Wh- questions)',
+    focus: 'Hacer cualquier pregunta con What, Where, When, Why, Who y How',
+    grammar: {
+      topic: 'Orden de las preguntas abiertas (QUASM)',
+      rule: 'Memoriza la fórmula mágica QUASM: Question word + Auxiliary (do/does) + Subject + Main verb. Esa estructura sirve para casi todo el inglés.',
+      pattern: 'What / Where / When / Why / How + do/does + sujeto + verbo?',
+      contrast: [
+        { bad: 'Where you live?', good: 'Where do you live?', note: 'No olvides el auxiliar "do" en preguntas.' },
+        { bad: 'Why you say that?', good: 'Why do you say that?', note: 'Siempre: Wh + do/does + sujeto.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cómo preguntas "¿A qué hora cierra el museo?"?',
+          options: ['What time close the museum?', 'What time does the museum close?', 'What time the museum closes?'],
+          answer: 1,
+          explain: 'QUASM: What time (Q) + does (A) + the museum (S) + close (M)?',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Por qué estudias inglés?"',
+          targetEn: 'Why do you study English?',
+          distractors: ['are', 'does', 'studies'],
+          explain: 'Why + do + you + study English?',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd10_v1', en: 'How often...?', es: '¿Con qué frecuencia...?', phon: 'jau ófen', exEn: 'How often do you practice English?', exEs: '¿Con qué frecuencia practicas inglés?' },
+      { id: 'd10_v2', en: 'How long does it take?', es: '¿Cuánto tiempo se tarda?', phon: 'jau long das it teik', exEn: 'How long does it take to get to the airport?', exEs: '¿Cuánto se tarda en llegar al aeropuerto?' },
+      { id: 'd10_v3', en: 'What kind of...?', es: '¿Qué tipo de...?', phon: 'wat kaind ov', exEn: 'What kind of music do you listen to?', exEs: '¿Qué tipo de música escuchas?' },
+      { id: 'd10_v4', en: 'Who do you live with?', es: '¿Con quién vives?', phon: 'ju du iu liv wid', exEn: 'Who do you live with in Valencia?', exEs: '¿Con quién vives en Valencia?' },
+      { id: 'd10_v5', en: 'Because I love it', es: 'Porque me encanta', phon: 'bikós ai lav it', exEn: 'Why do you run every day? — Because I love it.', exEs: '¿Por qué corres cada día? — Porque me encanta.' },
+    ],
+    video: {
+      title: 'Entrevista rápida entre viajeros',
+      context: 'En un tren, dos pasajeros conversan sobre trabajo y traslados.',
+      settingIcon: 'travel',
+      youtubeQuery: 'wh questions english speaking practice dialogue',
+      lines: [
+        { spk: 'Elena', en: 'Where do you usually travel for work?', es: '¿Adónde sueles viajar por trabajo?' },
+        { spk: 'Mark', en: 'Mostly to Brussels and Paris. Twice a month.', es: 'Sobre todo a Bruselas y París. Dos veces al mes.' },
+        { spk: 'Elena', en: 'Oh, nice! How long does the train take from London?', es: '¡Ah, qué bien! ¿Cuánto tarda el tren desde Londres?' },
+        { spk: 'Mark', en: 'About two hours to Paris. Why do you ask?', es: 'Unas dos horas a París. ¿Por qué lo preguntas?' },
+      ],
+      quiz: {
+        questionEs: '¿Con qué frecuencia viaja Mark por trabajo?',
+        options: ['Cada semana', 'Dos veces al mes', 'Dos veces al año'],
+        answer: 1,
+        explain: 'Dice: "Twice a month."'
+      },
+    },
+    challenge: 'Haz 5 preguntas seguidas en voz alta usando What, Where, When, Why y How long.',
+  },
+  {
+    day: 11, month: 1, week: 2, level: 'A1',
+    title: 'Adverbios de frecuencia y tiempo',
+    focus: 'Expresar con qué frecuencia haces las cosas colocándolos en el sitio exacto',
+    grammar: {
+      topic: 'Always, usually, often, sometimes, rarely, never',
+      rule: 'Los adverbios de frecuencia van DELANTE del verbo principal ("I always drink water"), pero DETRÁS del verbo To Be ("I am always on time").',
+      pattern: 'Sujeto + adverbio + verbo | Sujeto + am/is/are + adverbio',
+      contrast: [
+        { bad: 'I drink always coffee.', good: 'I always drink coffee.', note: 'Adverbio delante del verbo principal.' },
+        { bad: 'She always is happy.', good: 'She is always happy.', note: 'Con To Be va después.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cuál es el orden correcto?',
+          options: ['They never are late.', 'They are never late.', 'Never they are late.'],
+          answer: 1,
+          explain: 'Con "are" (To Be), "never" va después: "are never".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "A veces veo vídeos en inglés."',
+          targetEn: 'I sometimes watch videos in English.',
+          distractors: ['am', 'never', 'watching'],
+          explain: 'Sujeto + sometimes + verbo (watch).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd11_v1', en: 'Every single day', es: 'Todos y cada uno de los días', phon: 'evri singol dei', exEn: 'I practice for thirty minutes every single day.', exEs: 'Practico treinta minutos todos los días.' },
+      { id: 'd11_v2', en: 'Once in a while', es: 'De vez en cuando', phon: 'wans in a wail', exEn: 'Once in a while, we eat out on Friday.', exEs: 'De vez en cuando salimos a cenar el viernes.' },
+      { id: 'd11_v3', en: 'Hardly ever', es: 'Casi nunca', phon: 'jardli ever', exEn: 'I hardly ever watch TV at night.', exEs: 'Casi nunca veo la tele por la noche.' },
+      { id: 'd11_v4', en: 'On weekdays', es: 'Entre semana', phon: 'on wikdeis', exEn: 'On weekdays I wake up early.', exEs: 'Entre semana me despierto temprano.' },
+      { id: 'd11_v5', en: 'On weekends', es: 'Los fines de semana', phon: 'on wikends', exEn: 'What do you usually do on weekends?', exEs: '¿Qué sueles hacer los fines de semana?' },
+    ],
+    video: {
+      title: 'Hábitos de estudio y deporte',
+      context: 'Dos amigos comparan su constancia con el ejercicio y los idiomas.',
+      settingIcon: 'street',
+      youtubeQuery: 'adverbs of frequency english listening conversation',
+      lines: [
+        { spk: 'Lia', en: 'Do you always go running before work?', es: '¿Siempre sales a correr antes de trabajar?' },
+        { spk: 'Ben', en: 'Usually, yes. On weekdays I run three times.', es: 'Normalmente sí. Entre semana corro tres veces.' },
+        { spk: 'Lia', en: 'Wow, I hardly ever exercise in the morning!', es: '¡Guau, yo casi nunca hago ejercicio por la mañana!' },
+        { spk: 'Ben', en: 'I’m never awake after nine p.m., so mornings work best.', es: 'Nunca estoy despierto después de las nueve, así que la mañana me va mejor.' },
+      ],
+      quiz: {
+        questionEs: '¿Por qué prefiere Ben correr por la mañana?',
+        options: ['Porque el parque cierra por la tarde', 'Porque nunca está despierto después de las 9 PM', 'Porque trabaja los fines de semana'],
+        answer: 1,
+        explain: 'Dice: "I’m never awake after nine p.m., so mornings work best."'
+      },
+    },
+    challenge: 'Di 4 frases reales sobre tu semana usando: always, usually, sometimes y hardly ever.',
+  },
+  {
+    day: 12, month: 1, week: 2, level: 'A1',
+    title: 'Gustos y preferencias (Love / Hate + -ing)',
+    focus: 'Hablar de lo que te gusta o detestas con la forma verbal adecuada',
+    grammar: {
+      topic: 'Like / Love / Enjoy / Hate + verbo-ing o sustantivo',
+      rule: 'Cuando después de like, love, enjoy, hate o don’t mind va otro verbo, en inglés se pone en -ING ("I love cooking", no "I love cook").',
+      pattern: 'Sujeto + like / love / hate / prefer + verbo-ing',
+      contrast: [
+        { bad: 'I like listen to podcasts.', good: 'I like listening to podcasts.', note: 'Después de like va -ing (o to listen).' },
+        { bad: 'I don’t like the spiders.', good: 'I don’t like spiders.', note: 'Plural general sin "the".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Completa: "She really enjoys ___ new languages."',
+          options: ['learn', 'learning', 'to learning'],
+          answer: 1,
+          explain: '"Enjoy" siempre exige -ing ("enjoy learning"), nunca "to".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Odio esperar en el tráfico."',
+          targetEn: 'I hate waiting in traffic.',
+          distractors: ['wait', 'am', 'for'],
+          explain: 'Hate + verbo-ing ("waiting").',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd12_v1', en: 'I’m really into...', es: 'Me interesa muchísimo / me flipa', phon: 'aim rili intu', exEn: 'I’m really into cooking Italian food.', exEs: 'Me encanta cocinar comida italiana.' },
+      { id: 'd12_v2', en: 'I can’t stand...', es: 'No soporto...', phon: 'ai kant stand', exEn: 'I can’t stand waking up on rainy Mondays.', exEs: 'No soporto despertarme los lunes lluviosos.' },
+      { id: 'd12_v3', en: 'In my free time', es: 'En mi tiempo libre', phon: 'in mai frii taim', exEn: 'In my free time, I love reading.', exEs: 'En mi tiempo libre me encanta leer.' },
+      { id: 'd12_v4', en: 'I prefer... to...', es: 'Prefiero... a...', phon: 'ai prifer... tu...', exEn: 'I prefer walking to taking the bus.', exEs: 'Prefiero caminar a coger el autobús.' },
+      { id: 'd12_v5', en: 'It’s worth it', es: 'Merece la pena', phon: 'its werz it', exEn: 'It takes effort, but it’s worth it.', exEs: 'Requiere esfuerzo, pero merece la pena.' },
+    ],
+    video: {
+      title: 'Aficiones y tiempo libre',
+      context: 'Dos personas descubren qué les gusta hacer los fines de semana.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'talking about hobbies likes dislikes english video',
+      lines: [
+        { spk: 'Nora', en: 'What do you enjoy doing in your free time?', es: '¿Qué disfrutas haciendo en tu tiempo libre?' },
+        { spk: 'Leo', en: 'I’m really into hiking and listening to audiobooks.', es: 'Me encanta hacer senderismo y escuchar audiolibros.' },
+        { spk: 'Nora', en: 'Nice! I prefer cycling to running. I can’t stand gyms.', es: '¡Qué bien! Yo prefiero ir en bici a correr. No soporto los gimnasios.' },
+        { spk: 'Leo', en: 'Same! Being outdoors is always worth it.', es: '¡Igual! Estar al aire libre siempre merece la pena.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué es lo que Nora no soporta?',
+        options: ['Ir en bicicleta', 'Los gimnasios', 'Los audiolibros'],
+        answer: 1,
+        explain: 'Nora afirma: "I can’t stand gyms."'
+      },
+    },
+    challenge: 'Expresa 2 cosas que disfrutas ("I really enjoy + -ing") y 1 que no soportas ("I can’t stand + -ing").',
+  },
+  {
+    day: 13, month: 1, week: 2, level: 'A1',
+    title: 'Conectores básicos (and, but, because, so)',
+    focus: 'Unir ideas cortas para sonar fluido y no hablar como un telegrama',
+    grammar: {
+      topic: 'Los 4 conectores que duplican tu fluidez',
+      rule: 'Con solo 4 palabras conectas cualquier pensamiento: AND (añade), BUT (contrasta), BECAUSE (da la razón), SO (da la consecuencia).',
+      pattern: 'Frase 1 + because (razón) | Frase 1 + so (resultado)',
+      contrast: [
+        { bad: 'I’m tired so I worked a lot.', good: 'I’m tired because I worked a lot.', note: 'Because = causa. So = consecuencia ("I worked a lot, so I’m tired").' },
+        { bad: 'Because I like it.', good: 'I study English because I like it.', note: 'Une siempre causa + consecuencia en una frase.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige el conector correcto: "It’s raining, ___ let’s take a taxi."',
+          options: ['because', 'so', 'but'],
+          answer: 1,
+          explain: 'Tomar un taxi es el resultado de que llueva → "so" (así que).',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Quiero ir, pero no tengo tiempo."',
+          targetEn: "I want to go, but I don't have time.",
+          distractors: ['so', 'because', 'no'],
+          explain: 'Contraste entre querer e impedimento → "but".',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd13_v1', en: 'That’s why...', es: 'Por eso...', phon: 'dats wai', exEn: 'I love travel; that’s why I learn English.', exEs: 'Me encanta viajar; por eso aprendo inglés.' },
+      { id: 'd13_v2', en: 'For example', es: 'Por ejemplo', phon: 'for igsampol', exEn: 'I watch short videos, for example BBC clips.', exEs: 'Veo vídeos cortos, por ejemplo clips de la BBC.' },
+      { id: 'd13_v3', en: 'First of all', es: 'En primer lugar / Antes que nada', phon: 'ferst ov ol', exEn: 'First of all, let’s check the schedule.', exEs: 'En primer lugar, revisemos el horario.' },
+      { id: 'd13_v4', en: 'Also / As well', es: 'También', phon: 'olsou / as wel', exEn: 'She speaks French and Spanish as well.', exEs: 'Ella habla francés y también español.' },
+      { id: 'd13_v5', en: 'In fact', es: 'De hecho', phon: 'in fakt', exEn: 'It looks hard; in fact, it’s quite simple.', exEs: 'Parece difícil; de hecho, es bastante sencillo.' },
+    ],
+    video: {
+      title: 'Explicando decisiones del día',
+      context: 'Un amigo explica por qué cambia de planes por la tarde.',
+      settingIcon: 'phone',
+      youtubeQuery: 'english linking words and but because so practice video',
+      lines: [
+        { spk: 'Sam', en: 'Hey! I can’t meet at six because I have a late delivery.', es: '¡Hola! No puedo quedar a las seis porque tengo un reparto tarde.' },
+        { spk: 'Mia', en: 'Oh, no worries. So are we meeting at seven instead?', es: 'Ah, sin problema. ¿Así que quedamos a las siete en su lugar?' },
+        { spk: 'Sam', en: 'Yes, I’ll be tired, but I really want to catch up.', es: 'Sí, estaré cansado, pero tengo muchas ganas de ponernos al día.' },
+        { spk: 'Mia', en: 'Great! First of all, let’s grab something quick to eat.', es: '¡Genial! Antes que nada, pillemos algo rápido para comer.' },
+      ],
+      quiz: {
+        questionEs: '¿Por qué no puede quedar Sam a las seis?',
+        options: ['Porque está enfermo', 'Porque tiene una entrega/reparto tarde', 'Porque no quiere comer'],
+        answer: 1,
+        explain: 'Explica: "because I have a late delivery."'
+      },
+    },
+    challenge: 'Cuenta en voz alta durante 45 segundos por qué aprendes inglés usando and, but, because y so.',
+  },
+  {
+    day: 14, month: 1, week: 2, level: 'A1',
+    title: 'Repaso y Test Semana 2',
+    focus: 'Integrar rutinas, preguntas QUASM, frecuencia, gustos y conectores',
+    grammar: {
+      topic: 'Checkpoint Semana 2',
+      rule: 'Ya puedes hablar de tu vida diaria y preguntar la de los demás. Recuerda: -s en he/she/it, auxiliar do/does al preguntar, verbo en -ing tras like/enjoy, y conectores para alargar frases.',
+      pattern: 'Wh- + do/does + sujeto + verbo | Sujeto + adv + verbo + but/because/so',
+      contrast: [
+        { bad: 'Does he likes cooking?', good: 'Does he like cooking?', note: 'Does absorbe la -s, y like pide -ing.' },
+        { bad: 'I go always late.', good: 'I always go late.', note: 'Adverbio delante del verbo.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la única frase sin errores:',
+          options: [
+            'Where does she works usually?',
+            'She usually works near the station because it’s convenient.',
+            'She enjoy working near the station.',
+          ],
+          answer: 1,
+          explain: '"She usually works..." tiene tercera persona, posición del adverbio y conector correctos.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Con qué frecuencia cocinas en casa?"',
+          targetEn: 'How often do you cook at home?',
+          distractors: ['does', 'are', 'cooking'],
+          explain: 'How often + do + you + cook at home?',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd14_v1', en: 'Catch up', es: 'Ponerse al día', phon: 'kach ap', exEn: 'Let’s grab coffee and catch up soon!', exEs: '¡Tomemos un café y pongámonos al día pronto!' },
+      { id: 'd14_v2', en: 'Be in a hurry', es: 'Tener prisa', phon: 'bi in a jari', exEn: 'Sorry, I’m in a hurry right now.', exEs: 'Perdón, ahora mismo tengo prisa.' },
+      { id: 'd14_v3', en: 'On time', es: 'A tiempo / puntual', phon: 'on taim', exEn: 'The bus is always on time here.', exEs: 'El autobús siempre llega puntual aquí.' },
+      { id: 'd14_v4', en: 'Make sense', es: 'Tener sentido', phon: 'meik sens', exEn: 'That explanation really makes sense.', exEs: 'Esa explicación tiene mucho sentido.' },
+      { id: 'd14_v5', en: 'Take a break', es: 'Tomarse un descanso', phon: 'teik a breik', exEn: 'Let’s take a ten-minute break.', exEs: 'Tomémonos un descanso de diez minutos.' },
+    ],
+    video: {
+      title: 'Poniéndose al día en la pausa del café',
+      context: 'Dos colegas resumen su semana usando rutinas, gustos y frecuencia.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'english conversation daily life habits review video',
+      lines: [
+        { spk: 'Clara', en: 'Hey! Do you have five minutes to take a break?', es: '¡Hola! ¿Tienes cinco minutos para descansar?' },
+        { spk: 'Luis', en: 'Yes, I’m not in a hurry today. How’s your week?', es: 'Sí, hoy no tengo prisa. ¿Qué tal tu semana?' },
+        { spk: 'Clara', en: 'Busy! I usually finish at six, so I hardly ever cook.', es: '¡Ajetreada! Suelo terminar a las seis, así que casi nunca cocino.' },
+        { spk: 'Luis', en: 'That makes sense. I really enjoy meal prepping on Sundays.', es: 'Tiene sentido. A mí me encanta preparar comida los domingos.' },
+      ],
+      quiz: {
+        questionEs: '¿Por qué casi nunca cocina Clara entre semana?',
+        options: ['Porque no le gusta cocinar', 'Porque suele terminar a las seis', 'Porque come en casa de sus padres'],
+        answer: 1,
+        explain: 'Dice: "I usually finish at six, so I hardly ever cook."'
+      },
+    },
+    challenge: 'Repasa tus tarjetas vencidas en Vocabulario y graba un resumen de 1 minuto sobre tu rutina semanal.',
+  },
+  {
+    day: 15, month: 1, week: 3, level: 'A1',
+    title: 'Pedir con educación: Can, Could y Would like',
+    focus: 'Pedir café, comida o favores como un nativo amable (sin sonar brusco)',
+    grammar: {
+      topic: 'Modales de cortesía: Can / Could / Would like',
+      rule: 'Nunca digas "Give me a coffee" ni "I want a coffee" en tiendas/restaurantes: suena seco. Usa "Can I have...?", "Could I get...?" o "I’d like...".',
+      pattern: 'I’d like + sustantivo/to verbo | Could I have + ... please?',
+      contrast: [
+        { bad: 'I want a water, give me.', good: 'Could I have a bottle of water, please?', note: 'Cortesía natural en cualquier país angloparlante.' },
+        { bad: 'I would like coffee, thanks. (si aceptas)', good: 'Yes, please! / I’d love one.', note: 'No digas "thanks" para rechazar sin añadir "No, thank you".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cuál es la forma más educada y natural de pedir la cuenta?',
+          options: ['Give me the bill.', 'Could we have the bill, please?', 'We want pay now.'],
+          answer: 1,
+          explain: '"Could we have the bill, please?" es educación de 10.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Me gustaría un café con leche de avena, por favor."',
+          targetEn: "I'd like a coffee with oat milk, please.",
+          distractors: ['want', 'to', 'has'],
+          explain: 'I’d like = I would like (me gustaría).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd15_v1', en: 'I’d like...', es: 'Me gustaría... / Querría...', phon: 'aid laik', exEn: 'I’d like a table for two near the window.', exEs: 'Me gustaría una mesa para dos cerca de la ventana.' },
+      { id: 'd15_v2', en: 'For here or to go?', es: '¿Para tomar aquí o para llevar?', phon: 'for jiar or tu gou', exEn: 'Is that for here or to go?', exEs: '¿Eso es para tomar aquí o para llevar?' },
+      { id: 'd15_v3', en: 'Anything else?', es: '¿Algo más?', phon: 'enizín els', exEn: 'Would you like anything else with your order?', exEs: '¿Desea algo más con su pedido?' },
+      { id: 'd15_v4', en: 'Could we have the bill?', es: '¿Nos trae la cuenta?', phon: 'kud wi jav de bil', exEn: 'Excuse me, could we have the bill when you’re ready?', exEs: 'Disculpe, ¿nos trae la cuenta cuando pueda?' },
+      { id: 'd15_v5', en: 'Keep the change', es: 'Quédese con el cambio', phon: 'kiip de cheinch', exEn: 'Here’s twenty euros — keep the change.', exEs: 'Aquí tiene veinte euros, quédese el cambio.' },
+    ],
+    video: {
+      title: 'Pidiendo en una cafetería moderna',
+      context: 'Un cliente pide desayuno y pregunta si es para llevar.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'ordering food at a cafe polite english video',
+      lines: [
+        { spk: 'Barista', en: 'Morning! What can I get for you today?', es: '¡Buenos días! ¿Qué le pongo hoy?' },
+        { spk: 'Guest', en: 'Hi! Could I get a large latte and a croissant, please?', es: '¡Hola! ¿Me pone un café con leche grande y un cruasán, por favor?' },
+        { spk: 'Barista', en: 'Sure! Is that for here or to go?', es: '¡Claro! ¿Para tomar aquí o para llevar?' },
+        { spk: 'Guest', en: 'To go, please. And could I also have a napkin?', es: 'Para llevar, por favor. ¿Y me daría también una servilleta?' },
+      ],
+      quiz: {
+        questionEs: '¿Qué pide el cliente exactamente?',
+        options: ['Un té pequeño para tomar allí', 'Un café con leche grande y un cruasán para llevar', 'Dos cafés solos'],
+        answer: 1,
+        explain: 'Pide "a large latte and a croissant" y responde "To go, please."'
+      },
+    },
+    challenge: 'Simula pedir tu bebida favorita en voz alta usando "Could I get..." y respondiendo "For here / To go".',
+  },
+  {
+    day: 16, month: 1, week: 3, level: 'A1',
+    title: 'Habilidad y permiso: Can / Can’t',
+    focus: 'Expresar lo que sabes hacer, lo que es posible y pedir permiso sin errores',
+    grammar: {
+      topic: 'Verbo modal Can / Can’t',
+      rule: 'Can NO lleva -s con he/she ("She can swim"), NO usa "to" después ("I can speak", no "I can to speak"), y pregunta invirtiendo sin "do" ("Can you help me?").',
+      pattern: 'Sujeto + can / can’t + verbo base | Can + sujeto + verbo base?',
+      contrast: [
+        { bad: 'He cans to drive well.', good: 'He can drive well.', note: 'Nunca -s ni "to" detrás de can.' },
+        { bad: 'Do you can open this?', good: 'Can you open this?', note: 'Can no necesita el auxiliar "do".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la frase correcta:',
+          options: ['She can to speak French.', 'She can speak French.', 'She cans speak French.'],
+          answer: 1,
+          explain: 'Can siempre va seguido del verbo en forma base sin "to" ni "-s".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Puedes ayudarme con esta maleta?"',
+          targetEn: 'Can you help me with this suitcase?',
+          distractors: ['do', 'to', 'helps'],
+          explain: 'Can + sujeto + verbo base (help).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd16_v1', en: 'Can I pay by phone?', es: '¿Puedo pagar con el móvil?', phon: 'kan ai pei bai foun', exEn: 'Can I pay by phone or do you need a card?', exEs: '¿Puedo pagar con el móvil o necesitan tarjeta?' },
+      { id: 'd16_v2', en: 'I can’t find my...', es: 'No encuentro mi...', phon: 'ai kant faind mai', exEn: 'I can’t find my boarding pass!', exEs: '¡No encuentro mi tarjeta de embarque!' },
+      { id: 'd16_v3', en: 'Can you say that again?', es: '¿Puede repetir eso?', phon: 'kan iu sei dat aguén', exEn: 'Sorry, can you say that again?', exEs: 'Perdone, ¿puede repetir eso?' },
+      { id: 'd16_v4', en: 'Speak a bit louder', es: 'Hablar un poco más alto', phon: 'spiik a bit lauder', exEn: 'Could you speak a bit louder? It’s noisy here.', exEs: '¿Podría hablar un poco más alto? Hay ruido aquí.' },
+      { id: 'd16_v5', en: 'Make it work', es: 'Hacer que funcione', phon: 'meik it werk', exEn: 'The Wi-Fi is slow, let’s try to make it work.', exEs: 'El Wi-Fi va lento, intentemos que funcione.' },
+    ],
+    video: {
+      title: 'Problemas con el Wi-Fi en el apartamento',
+      context: 'Un huésped llama a recepción porque no puede conectarse.',
+      settingIcon: 'phone',
+      youtubeQuery: 'can cant english conversation practice video',
+      lines: [
+        { spk: 'Guest', en: 'Hi, I can’t connect to the Wi-Fi in my room.', es: 'Hola, no puedo conectarme al Wi-Fi en mi habitación.' },
+        { spk: 'Host', en: 'Let me check. Can you see the network "Guest-5G"?', es: 'Déjeme mirar. ¿Puede ver la red "Guest-5G"?' },
+        { spk: 'Guest', en: 'Yes, I can, but the password doesn’t work.', es: 'Sí puedo, pero la contraseña no funciona.' },
+        { spk: 'Host', en: 'Ah, use capital letters! Can you try again now?', es: '¡Ah, use mayúsculas! ¿Puede probar otra vez ahora?' },
+      ],
+      quiz: {
+        questionEs: '¿Cuál era el fallo con la contraseña del Wi-Fi?',
+        options: ['La red estaba caída', 'Faltaban las letras mayúsculas', 'Era la red equivocada'],
+        answer: 1,
+        explain: 'El anfitrión indica: "Ah, use capital letters!"'
+      },
+    },
+    challenge: 'Di 3 cosas que sabes hacer bien y 2 que aún no puedes hacer usando "I can..." y "I can’t...".',
+  },
+  {
+    day: 17, month: 1, week: 3, level: 'A1',
+    title: 'Necesidad y obligación: Have to / Need to',
+    focus: 'Hablar de obligaciones diarias y necesidades urgentes en trabajo y viajes',
+    grammar: {
+      topic: 'Have to / Don’t have to vs Mustn’t',
+      rule: '"Have to" expresa obligación práctica ("I have to leave early"). Cuidado: "Don’t have to" significa "NO es necesario" (opcional), mientras que "Mustn’t" significa prohibido.',
+      pattern: 'I/You/We/They have to + verbo | He/She has to + verbo',
+      contrast: [
+        { bad: 'I have that go now.', good: 'I have to go now.', note: 'En inglés es "have TO", nunca "have that".' },
+        { bad: 'You don’t must pay.', good: 'You don’t have to pay.', note: '"No hace falta que pagues" = don’t have to.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Si la entrada es gratis ("No tienes que pagar"), dices:',
+          options: ['You mustn’t pay.', 'You don’t have to pay.', 'You haven’t pay.'],
+          answer: 1,
+          explain: '"Don’t have to" indica ausencia de obligación (es opcional/gratis).',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Tenemos que estar en el aeropuerto a las seis."',
+          targetEn: 'We have to be at the airport at six.',
+          distractors: ['that', 'musts', 'in'],
+          explain: 'We have to + verbo base (be) + at the airport.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd17_v1', en: 'I have to run', es: 'Me tengo que ir volando', phon: 'ai jav tu ran', exEn: 'Look at the time — I have to run!', exEs: '¡Mira la hora — me tengo que ir volando!' },
+      { id: 'd17_v2', en: 'You don’t have to...', es: 'No hace falta que...', phon: 'iu dount jav tu', exEn: 'You don’t have to bring anything.', exEs: 'No hace falta que traigas nada.' },
+      { id: 'd17_v3', en: 'I need to check', es: 'Necesito comprobar', phon: 'ai niid tu chek', exEn: 'Wait a second, I need to check my email.', exEs: 'Espera un segundo, necesito mirar mi correo.' },
+      { id: 'd17_v4', en: 'Do I have to book?', es: '¿Tengo que reservar?', phon: 'du ai jav tu buk', exEn: 'Do I have to book a ticket in advance?', exEs: '¿Tengo que reservar entrada con antelación?' },
+      { id: 'd17_v5', en: 'In advance', es: 'Con antelación', phon: 'in adváns', exEn: 'It’s cheaper if you book in advance.', exEs: 'Es más barato si reservas con antelación.' },
+    ],
+    video: {
+      title: 'Requisitos para entrar al museo',
+      context: 'Dos turistas preguntan en taquilla sobre entradas y mochilas.',
+      settingIcon: 'travel',
+      youtubeQuery: 'have to need to english conversation practice',
+      lines: [
+        { spk: 'Tour', en: 'Hi! Do we have to buy tickets online?', es: '¡Hola! ¿Tenemos que comprar las entradas por internet?' },
+        { spk: 'Staff', en: 'No, you don’t have to, but the line is shorter online.', es: 'No hace falta, pero la cola es más corta por internet.' },
+        { spk: 'Tour', en: 'Okay, and do I need to leave my backpack at the entrance?', es: 'Vale, ¿y necesito dejar mi mochila en la entrada?' },
+        { spk: 'Staff', en: 'Yes, large bags have to stay in the lockers, please.', es: 'Sí, las bolsas grandes tienen que quedarse en las taquillas, por favor.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué es obligatorio según el personal del museo?',
+        options: ['Comprar entrada online', 'Dejar las mochilas grandes en las taquillas', 'Pagar en efectivo'],
+        answer: 1,
+        explain: 'Indica: "large bags have to stay in the lockers, please."'
+      },
+    },
+    challenge: 'Enumera en voz alta 3 cosas que tienes que hacer mañana ("Tomorrow I have to...") y 1 que no hace falta ("I don’t have to...").',
+  },
+  {
+    day: 18, month: 1, week: 3, level: 'A1',
+    title: 'En el restaurante: pedir, alergias y pagar',
+    focus: 'Desenvolverte en cualquier restaurante con seguridad desde la reserva hasta la propina',
+    grammar: {
+      topic: 'Frases hechas de restaurante y contables/incontables',
+      rule: 'Comida y bebida suelen ser incontables (some water, some bread, a glass of wine). Para pedir platos del menú di "I’ll have the..." ("Tomaré el...").',
+      pattern: 'I’ll have the + plato | Could I get + bebida/extra?',
+      contrast: [
+        { bad: 'For me the salmon.', good: 'I’ll have the salmon, please.', note: 'En inglés natural dices "I’ll have...".' },
+        { bad: 'I’m allergic at nuts.', good: 'I’m allergic to nuts.', note: 'Allergic va siempre con "to".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'El camarero pregunta "What would you like to drink?". Respondes:',
+          options: ['For me water.', 'I’ll just have sparkling water, please.', 'I take water.'],
+          answer: 1,
+          explain: '"I’ll have..." es la fórmula estándar al pedir.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Tiene algo sin gluten?"',
+          targetEn: 'Do you have anything gluten-free?',
+          distractors: ['some', 'are', 'without'],
+          explain: 'En preguntas abiertas usamos "anything".',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd18_v1', en: 'A table for two', es: 'Una mesa para dos', phon: 'a teibol for tu', exEn: 'Hi, do you have a table for two?', exEs: 'Hola, ¿tienen mesa para dos?' },
+      { id: 'd18_v2', en: 'I’ll have the...', es: 'Tomaré el/la...', phon: 'ail jav de', exEn: 'I’ll have the grilled chicken with salad.', exEs: 'Tomaré el pollo a la plancha con ensalada.' },
+      { id: 'd18_v3', en: 'Still or sparkling?', es: '¿Agua sin gas o con gas?', phon: 'stil or sparklin', exEn: 'Would you like still or sparkling water?', exEs: '¿Quieren agua sin gas o con gas?' },
+      { id: 'd18_v4', en: 'Allergic to...', es: 'Alérgico/a a...', phon: 'aléryik tu', exEn: 'I’m allergic to shellfish, sorry.', exEs: 'Soy alérgico al marisco, disculpe.' },
+      { id: 'd18_v5', en: 'Is service included?', es: '¿Está incluido el servicio?', phon: 'is servis inkludid', exEn: 'Excuse me, is service included in the bill?', exEs: 'Disculpe, ¿está el servicio incluido en la cuenta?' },
+    ],
+    video: {
+      title: 'Cenando fuera y pidiendo sin alérgenos',
+      context: 'Una pareja pide cena y pregunta por ingredientes.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'ordering food at a restaurant english conversation video',
+      lines: [
+        { spk: 'Waiter', en: 'Are you ready to order, or do you need a few more minutes?', es: '¿Están listos para pedir o necesitan unos minutos más?' },
+        { spk: 'Guest', en: 'We’re ready! I’ll have the pasta. Does it contain nuts?', es: '¡Estamos listos! Tomaré la pasta. ¿Lleva frutos secos?' },
+        { spk: 'Waiter', en: 'No, it’s completely nut-free. Still or sparkling water?', es: 'No, es totalmente sin frutos secos. ¿Agua sin gas o con gas?' },
+        { spk: 'Guest', en: 'Still tap water is great, thank you!', es: 'Agua del grifo sin gas está genial, ¡gracias!' },
+      ],
+      quiz: {
+        questionEs: '¿Qué pregunta el cliente antes de confirmar su plato?',
+        options: ['Si es picante', 'Si lleva frutos secos', 'Si tarda mucho'],
+        answer: 1,
+        explain: 'Pregunta: "Does it contain nuts?"'
+      },
+    },
+    challenge: 'Haz tu pedido completo imaginario en voz alta: bebida, primer plato, alergia y pedir la cuenta.',
+  },
+  {
+    day: 19, month: 1, week: 3, level: 'A1',
+    title: 'De compras: tallas, probarse y cambios',
+    focus: 'Entender preguntas de dependientes y expresar si algo te queda bien',
+    grammar: {
+      topic: 'This / That / These / Those y One / Ones',
+      rule: 'Para no repetir el nombre de la prenda usa "one" (singular: "a bigger one") o "ones" (plural: "the blue ones"). Ojo con "clothes" (ropa): siempre es plural.',
+      pattern: 'This/These (cerca) | That/Those (lejos) | Can I try this on?',
+      contrast: [
+        { bad: 'Do you have in a medium?', good: 'Do you have this in a medium?', note: 'Incluye "this/it" detrás del verbo.' },
+        { bad: 'I like the blue.', good: 'I like the blue one.', note: 'Añade "one" para referirte al objeto.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Eliges unos zapatos distintos más grandes. Dices:',
+          options: ['Do you have bigger?', 'Do you have these in a bigger size?', 'I want the bigs ones.'],
+          answer: 1,
+          explain: '"In a bigger size" es la expresión natural para pedir talla más grande.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Puedo probarme esta camisa?"',
+          targetEn: 'Can I try this shirt on?',
+          distractors: ['these', 'put', 'at'],
+          explain: '"Try ... on" = probarse ropa.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd19_v1', en: 'I’m just looking, thanks', es: 'Solo estoy mirando, gracias', phon: 'aim yast lukin zanks', exEn: 'Can I help you? — I’m just looking, thanks.', exEs: '¿Puedo ayudarle? — Solo estoy mirando, gracias.' },
+      { id: 'd19_v2', en: 'Try it on', es: 'Probárselo (ropa)', phon: 'trai it on', exEn: 'Where can I try this jacket on?', exEs: '¿Dónde puedo probarme esta chaqueta?' },
+      { id: 'd19_v3', en: 'Fitting rooms', es: 'Probadores', phon: 'fitin rums', exEn: 'The fitting rooms are on the right.', exEs: 'Los probadores están a la derecha.' },
+      { id: 'd19_v4', en: 'It fits well', es: 'Me queda bien (de talla)', phon: 'it fits wel', exEn: 'I love it, it fits really well.', exEs: 'Me encanta, queda muy bien de talla.' },
+      { id: 'd19_v5', en: 'Can I return it?', es: '¿Puedo devolverlo?', phon: 'kan ai ritern it', exEn: 'If it doesn’t fit, can I return it?', exEs: 'Si no le queda bien, ¿puedo devolverlo?' },
+    ],
+    video: {
+      title: 'Cambiando una talla en la tienda',
+      context: 'Un comprador se prueba una prenda y pide otra talla.',
+      settingIcon: 'shop',
+      youtubeQuery: 'shopping for clothes english conversation video',
+      lines: [
+        { spk: 'Clerk', en: 'Hi there, are you finding everything okay?', es: 'Hola, ¿encuentra todo bien?' },
+        { spk: 'Buyer', en: 'Yes, thanks! Could I try this sweater on? Where are the fitting rooms?', es: '¡Sí, gracias! ¿Puedo probarme este jersey? ¿Dónde están los probadores?' },
+        { spk: 'Clerk', en: 'Right over there. Let me know if you need another size.', es: 'Justo por allí. Dígame si necesita otra talla.' },
+        { spk: 'Buyer', en: 'Actually, it’s a bit tight. Do you have it in a large?', es: 'La verdad es que queda un poco justo. ¿Lo tienen en talla grande?' },
+      ],
+      quiz: {
+        questionEs: '¿Por qué pide otra talla el comprador?',
+        options: ['Porque es demasiado largo', 'Porque queda un poco justo', 'Porque prefiere otro color'],
+        answer: 1,
+        explain: 'Comenta: "Actually, it’s a bit tight."'
+      },
+    },
+    challenge: 'Escucha el diálogo en modo "Sin subtítulos" una vez y luego haz shadowing mirando los precios o prendas de una web en inglés.',
+  },
+  {
+    day: 20, month: 1, week: 3, level: 'A1',
+    title: 'Moverse por la ciudad y pedir direcciones',
+    focus: 'Entender indicaciones rápidas en la calle sin perderte en el primer giro',
+    grammar: {
+      topic: 'Imperativo y preposiciones de movimiento',
+      rule: 'Para dar instrucciones usamos el verbo directo sin sujeto: "Go straight ahead", "Turn left at the corner", "Cross the street". Nunca digas "Go to left".',
+      pattern: 'Go straight + Turn left/right + It’s on your left/right',
+      contrast: [
+        { bad: 'Turn to the left in the bank.', good: 'Turn left at the bank.', note: 'Sin "to the" ni "in": "Turn left at...".' },
+        { bad: 'Follow straight.', good: 'Go straight ahead.', note: 'No se traduce literal "seguir recto" como follow.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cómo dices "Sigue todo recto dos manzanas"?',
+          options: ['Follow straight two blocks.', 'Go straight ahead for two blocks.', 'Walk direct two blocks.'],
+          answer: 1,
+          explain: '"Go straight ahead for two blocks" es la forma nativa.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Gira a la derecha en el semáforo."',
+          targetEn: 'Turn right at the traffic lights.',
+          distractors: ['on', 'to', 'follow'],
+          explain: 'Turn right + at + punto de referencia.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd20_v1', en: 'Go straight ahead', es: 'Sigue todo recto', phon: 'gou streit ajed', exEn: 'Go straight ahead until you see the park.', exEs: 'Sigue recto hasta que veas el parque.' },
+      { id: 'd20_v2', en: 'At the corner', es: 'En la esquina', phon: 'at de korner', exEn: 'Turn left at the corner by the bakery.', exEs: 'Gira a la izquierda en la esquina junto a la panadería.' },
+      { id: 'd20_v3', en: 'Across from / Opposite', es: 'Enfrente de', phon: 'akros from / óposit', exEn: 'The pharmacy is right across from the station.', exEs: 'La farmacia está justo enfrente de la estación.' },
+      { id: 'd20_v4', en: 'Five minutes on foot', es: 'A cinco minutos a pie', phon: 'faiv minits on fut', exEn: 'Don’t take a taxi, it’s five minutes on foot.', exEs: 'No cojas taxi, está a cinco minutos andando.' },
+      { id: 'd20_v5', en: 'You can’t miss it', es: 'No tiene pérdida', phon: 'iu kant mis it', exEn: 'It’s a big green sign — you can’t miss it!', exEs: 'Es un cartel verde grande — ¡no tiene pérdida!' },
+    ],
+    video: {
+      title: 'Encontrando la parada de metro',
+      context: 'Un peatón pregunta a una vecina cómo llegar al metro más cercano.',
+      settingIcon: 'street',
+      youtubeQuery: 'asking and giving directions english video dialogue',
+      lines: [
+        { spk: 'Tom', en: 'Excuse me, is there a metro station near here?', es: 'Disculpe, ¿hay una estación de metro cerca de aquí?' },
+        { spk: 'Local', en: 'Yes! Go straight ahead for two blocks, then turn left at the pharmacy.', es: '¡Sí! Siga todo recto dos calles y luego gire a la izquierda en la farmacia.' },
+        { spk: 'Tom', en: 'Okay, straight two blocks and left. How far is it?', es: 'Vale, recto dos calles e izquierda. ¿A qué distancia está?' },
+        { spk: 'Local', en: 'Only four minutes on foot. It’s across from the bank — you can’t miss it.', es: 'Solo a cuatro minutos andando. Está enfrente del banco — no tiene pérdida.' },
+      ],
+      quiz: {
+        questionEs: '¿En qué punto debe girar Tom a la izquierda?',
+        options: ['En el banco', 'En la farmacia', 'En el semáforo'],
+        answer: 1,
+        explain: 'Dice: "then turn left at the pharmacy."'
+      },
+    },
+    challenge: 'Abre Apple Maps o Google Maps en tu iPhone, ponlo en inglés un momento y lee en voz alta las próximas 3 indicaciones.',
+  },
+  {
+    day: 21, month: 1, week: 3, level: 'A2',
+    title: 'Repaso y Test Semana 3',
+    focus: 'Unificar modales de cortesía, compras, restaurante y direcciones',
+    grammar: {
+      topic: 'Checkpoint Semana 3',
+      rule: 'Esta semana ya resuelves situaciones reales de viaje: pedir con "Could I have / I’d like", explicar obligaciones con "have to / don’t have to", comprar y guiarte por la ciudad.',
+      pattern: 'Could I...? | I’ll have... | Have to vs Don’t have to | Turn left at...',
+      contrast: [
+        { bad: 'Give me the menu, please.', good: 'Could I see the menu, please?', note: 'Mucho más educado.' },
+        { bad: 'Can you to help me?', good: 'Can you help me?', note: 'Sin "to" tras modales.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la frase correcta en un restaurante:',
+          options: ['I have allergic to milk.', 'I’ll have the soup, and I’m allergic to nuts.', 'For me soup, thank you.'],
+          answer: 1,
+          explain: '"I’ll have..." + "I’m allergic to...".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "No tienes que pagar en efectivo, puedes pagar con móvil."',
+          targetEn: "You don't have to pay in cash, you can pay by phone.",
+          distractors: ['mustn’t', 'to', 'with'],
+          explain: 'Don’t have to = no hace falta; pay in cash / pay by phone.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd21_v1', en: 'I’m looking for...', es: 'Estoy buscando...', phon: 'aim lukin for', exEn: 'Excuse me, I’m looking for the exit.', exEs: 'Disculpe, estoy buscando la salida.' },
+      { id: 'd21_v2', en: 'It doesn’t matter', es: 'No importa', phon: 'it dasent mater', exEn: 'Small or large? — It doesn’t matter.', exEs: '¿Pequeño o grande? — No importa.' },
+      { id: 'd21_v3', en: 'Just a moment', es: 'Un momento por favor', phon: 'yast a moument', exEn: 'Just a moment, let me check the price.', exEs: 'Un momento, déjeme comprobar el precio.' },
+      { id: 'd21_v4', en: 'Right away', es: 'Enseguida / de inmediato', phon: 'rait awei', exEn: 'I’ll bring you some water right away.', exEs: 'Le traigo agua enseguida.' },
+      { id: 'd21_v5', en: 'Thanks anyway', es: 'Gracias de todas formas', phon: 'zanks eniwei', exEn: 'Out of stock? Okay, thanks anyway!', exEs: '¿Agotado? Vale, ¡gracias de todas formas!' },
+    ],
+    video: {
+      title: 'Simulación completa en un centro comercial',
+      context: 'Un visitante pregunta dónde está una tienda y si hay descuento.',
+      settingIcon: 'shop',
+      youtubeQuery: 'english survival phrases shopping restaurant directions video',
+      lines: [
+        { spk: 'Eva', en: 'Excuse me, I’m looking for a pharmacy inside this mall.', es: 'Disculpe, estoy buscando una farmacia dentro de este centro.' },
+        { spk: 'Guard', en: 'Go straight to the escalators, then turn right. You can’t miss it.', es: 'Vaya recto hasta las escaleras mecánicas y gire a la derecha. No tiene pérdida.' },
+        { spk: 'Eva', en: 'Thanks! Do I have to wear a mask inside?', es: '¡Gracias! ¿Tengo que llevar mascarilla dentro?' },
+        { spk: 'Guard', en: 'No, you don’t have to anymore. Have a nice day!', es: 'No, ya no hace falta. ¡Que tenga buen día!' },
+      ],
+      quiz: {
+        questionEs: '¿Qué le indica el guardia sobre la mascarilla?',
+        options: ['Es obligatoria', 'Ya no hace falta llevarla', 'La venden dentro'],
+        answer: 1,
+        explain: 'Responde: "No, you don’t have to anymore."'
+      },
+    },
+    challenge: 'Completa hoy una ronda de repaso SRS de todas las tarjetas pendientes de las Semanas 1 a 3.',
+  },
+  {
+    day: 22, month: 1, week: 4, level: 'A2',
+    title: 'Presente continuo: lo que pasa ahora',
+    focus: 'Describir acciones en curso justo en este momento o esta semana',
+    grammar: {
+      topic: 'Present Continuous (am / is / are + verbo-ing)',
+      rule: 'Se usa para lo que ocurre AHORA mismo ("I’m working") o cambios temporales ("I’m learning English these months"). No olvides el verbo To Be delante del -ing.',
+      pattern: 'Sujeto + am/is/are + verbo-ing',
+      contrast: [
+        { bad: 'I working from home today.', good: 'I’m working from home today.', note: 'Nunca omitas am/is/are.' },
+        { bad: 'What you doing?', good: 'What are you doing?', note: 'Pregunta con "are" delante de you.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Si llamas a un amigo y te pregunta qué haces ahora mismo:',
+          options: ['I cook dinner now.', 'I’m cooking dinner right now.', 'I cooking dinner now.'],
+          answer: 1,
+          explain: 'Acción en progreso ahora → "I’m cooking".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "¿Qué está viendo tu hermana ahora?"',
+          targetEn: 'What is your sister watching right now?',
+          distractors: ['does', 'are', 'watch'],
+          explain: 'What + is + sujeto + verbo-ing?',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd22_v1', en: 'Right now', es: 'Ahora mismo', phon: 'rait nau', exEn: 'Sorry, I’m talking to a client right now.', exEs: 'Perdón, estoy hablando con un cliente ahora mismo.' },
+      { id: 'd22_v2', en: 'At the moment', es: 'En estos momentos', phon: 'at de moument', exEn: 'We’re testing a new system at the moment.', exEs: 'Estamos probando un sistema nuevo en estos momentos.' },
+      { id: 'd22_v3', en: 'These days', es: 'Últimamente / estos días', phon: 'diis deis', exEn: 'I’m sleeping much better these days.', exEs: 'Estoy durmiendo mucho mejor estos días.' },
+      { id: 'd22_v4', en: 'Wait a second', es: 'Espera un segundo', phon: 'weit a sekond', exEn: 'Wait a second, I’m opening the door.', exEs: 'Espera un segundo, estoy abriendo la puerta.' },
+      { id: 'd22_v5', en: 'Getting better', es: 'Mejorando poco a poco', phon: 'getin beter', exEn: 'My listening is getting better every week.', exEs: 'Mi comprensión auditiva va mejorando cada semana.' },
+    ],
+    video: {
+      title: 'Llamada en directo desde la estación',
+      context: 'Dos amigos coordinan dónde encontrarse mientras uno va de camino.',
+      settingIcon: 'phone',
+      youtubeQuery: 'present continuous real life conversation english video',
+      lines: [
+        { spk: 'Leo', en: 'Hey, where are you? The movie starts in fifteen minutes!', es: 'Oye, ¿dónde estás? ¡La película empieza en quince minutos!' },
+        { spk: 'Mia', en: 'I’m walking out of the station right now! Are you waiting inside?', es: '¡Estoy saliendo de la estación ahora mismo! ¿Estás esperando dentro?' },
+        { spk: 'Leo', en: 'Yeah, I’m buying popcorn at the counter.', es: 'Sí, estoy comprando palomitas en el mostrador.' },
+        { spk: 'Mia', en: 'Awesome! Don’t worry, it’s not raining anymore so I’m running.', es: '¡Genial! No te preocupes, ya no llueve así que voy corriendo.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué está haciendo Leo mientras habla por teléfono?',
+        options: ['Saliendo del metro', 'Comprando palomitas', 'Esperando bajo la lluvia'],
+        answer: 1,
+        explain: 'Dice: "I’m buying popcorn at the counter."'
+      },
+    },
+    challenge: 'Describe en voz alta 4 cosas que están pasando a tu alrededor ahora mismo usando "...is/are + -ing".',
+  },
+  {
+    day: 23, month: 1, week: 4, level: 'A2',
+    title: 'Presente simple vs Presente continuo',
+    focus: 'Distinguir hábitos permanentes de acciones temporales y conocer los verbos de estado',
+    grammar: {
+      topic: 'Rutina (Simple) vs Momento actual (Continuo) + Stative Verbs',
+      rule: 'Usa Simple para siempre/hábito ("I live in Spain") y Continuo para hoy/temporal ("I’m staying in a hotel"). Verbos de estado mental o posesión (know, want, need, understand, have=poseer, love) NO llevan -ing.',
+      pattern: 'Usually/Always → Simple | Now/Today/This week → Continuo',
+      contrast: [
+        { bad: 'I’m knowing the answer.', good: 'I know the answer.', note: 'Know, want, need y like no van en continuo.' },
+        { bad: 'Today I wear a blue shirt.', good: 'Today I’m wearing a blue shirt.', note: 'Ropa puesta hoy → Presente continuo.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la frase correcta:',
+          options: ['I’m not understanding this word.', 'I don’t understand this word.', 'I not understand this word.'],
+          answer: 1,
+          explain: '"Understand" es un verbo de estado mental → presente simple ("don’t understand").',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Normalmente trabajo en Madrid, pero esta semana trabajo desde casa."',
+          targetEn: "I usually work in Madrid, but this week I'm working from home.",
+          distractors: ['works', 'working', 'am'],
+          explain: 'Usually → work (hábito); this week → I’m working (temporal).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd23_v1', en: 'Wear vs Put on', es: 'Llevar puesto vs ponerse', phon: 'wer / put on', exEn: 'She’s wearing a green coat today.', exEs: 'Ella lleva puesto un abrigo verde hoy.' },
+      { id: 'd23_v2', en: 'Usually vs Today', es: 'Normalmente frente a hoy', phon: 'iúshuali / tudei', exEn: 'I usually drink tea, but today I’m having coffee.', exEs: 'Normalmente bebo té, pero hoy tomo café.' },
+      { id: 'd23_v3', en: 'I don’t understand', es: 'No lo entiendo', phon: 'ai dount anderstánd', exEn: 'Sorry, I don’t understand what you mean.', exEs: 'Perdón, no entiendo lo que quieres decir.' },
+      { id: 'd23_v4', en: 'I mean...', es: 'Quiero decir...', phon: 'ai miin', exEn: 'I mean the one on the top shelf.', exEs: 'Me refiero al que está en la balda superior.' },
+      { id: 'd23_v5', en: 'Temporarily', es: 'Temporalmente', phon: 'temporérili', exEn: 'We’re staying with friends temporarily.', exEs: 'Nos quedamos con amigos temporalmente.' },
+    ],
+    video: {
+      title: 'Trabajo habitual vs proyecto temporal',
+      context: 'Un profesional explica cómo ha cambiado su rutina esta semana.',
+      settingIcon: 'office',
+      youtubeQuery: 'present simple vs present continuous english video',
+      lines: [
+        { spk: 'Sam', en: 'Do you normally work from the office?', es: '¿Normalmente trabajas desde la oficina?' },
+        { spk: 'Ana', en: 'Yes, I drive there every day, but this week I’m working remotely.', es: 'Sí, conduzco hasta allí cada día, pero esta semana trabajo en remoto.' },
+        { spk: 'Sam', en: 'Oh, nice! Why are you staying home this week?', es: '¡Ah, qué bien! ¿Por qué te quedas en casa esta semana?' },
+        { spk: 'Ana', en: 'Because we’re painting the office! Honestly, I love working from home.', es: '¡Porque están pintando la oficina! Sinceramente, me encanta trabajar desde casa.' },
+      ],
+      quiz: {
+        questionEs: '¿Por qué trabaja Ana desde casa esta semana?',
+        options: ['Porque su coche está estropeado', 'Porque están pintando la oficina', 'Porque está enferma'],
+        answer: 1,
+        explain: 'Explica: "Because we’re painting the office!"'
+      },
+    },
+    challenge: 'Di 2 frases contrastando tu rutina con esta semana: "I usually..., but this week I’m...".',
+  },
+  {
+    day: 24, month: 1, week: 4, level: 'A2',
+    title: 'Hay / No hay: There is / There are + Some / Any',
+    focus: 'Describir habitaciones, ciudades, menús y disponibilidad en stock',
+    grammar: {
+      topic: 'There is / There are + Quantifiers',
+      rule: '"Hay" en inglés NO es "have", siempre es "There is" (singular o incontable) o "There are" (plural). Usa "some" para afirmar, y "any" para negar y preguntar.',
+      pattern: 'There is (a/some) + sing/incontable | There are (some/many) + plural',
+      contrast: [
+        { bad: 'Have two pharmacies on this street.', good: 'There are two pharmacies on this street.', note: '"Hay" existencia = There is / There are.' },
+        { bad: 'There aren’t some apples.', good: 'There aren’t any apples.', note: 'En negativas se usa "any", no "some".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Preguntas si queda leche en la nevera:',
+          options: ['Is there any milk left?', 'Are there some milk?', 'Has any milk in the fridge?'],
+          answer: 0,
+          explain: 'Leche es incontable (singular) + pregunta → "Is there any milk?".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Hay un buen restaurante enfrente del hotel."',
+          targetEn: 'There is a good restaurant across from the hotel.',
+          distractors: ['have', 'are', 'any'],
+          explain: 'Un restaurante (singular) → There is a...',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd24_v1', en: 'Is there any...?', es: '¿Hay algo de...?', phon: 'is der eni', exEn: 'Is there any sugar left in the jar?', exEs: '¿Queda algo de azúcar en el bote?' },
+      { id: 'd24_v2', en: 'There’s plenty of...', es: 'Hay muchísimo/de sobra...', phon: 'ders plenti ov', exEn: 'Don’t rush, there’s plenty of time.', exEs: 'No corras, hay tiempo de sobra.' },
+      { id: 'd24_v3', en: 'Out of stock', es: 'Agotado / sin existencias', phon: 'aut ov stok', exEn: 'I’m sorry, there aren’t any left — it’s out of stock.', exEs: 'Lo siento, no queda ninguno — está agotado.' },
+      { id: 'd24_v4', en: 'A few vs A little', es: 'Unos pocos (contable) vs un poco', phon: 'a fiu / a litol', exEn: 'We have a few chairs and a little water.', exEs: 'Tenemos unas cuantas sillas y un poco de agua.' },
+      { id: 'd24_v5', en: 'Nearby', es: 'Cerca / cercano', phon: 'niarbai', exEn: 'Are there any ATMs nearby?', exEs: '¿Hay algún cajero automático cerca?' },
+    ],
+    video: {
+      title: 'Revisando el inventario y el apartamento',
+      context: 'Una pareja comprueba qué falta en la cocina de un apartamento alquilado.',
+      settingIcon: 'home',
+      youtubeQuery: 'there is there are some any english conversation',
+      lines: [
+        { spk: 'Elena', en: 'Let’s check the kitchen. Is there any coffee?', es: 'Revisemos la cocina. ¿Hay algo de café?' },
+        { spk: 'Mark', en: 'Yes, there’s a jar of coffee and some tea bags, too.', es: 'Sí, hay un bote de café y también algunas bolsitas de té.' },
+        { spk: 'Elena', en: 'Great! Are there any clean towels in the bathroom?', es: '¡Genial! ¿Hay toallas limpias en el baño?' },
+        { spk: 'Mark', en: 'Yes, there are four fresh towels on the shelf, and plenty of soap.', es: 'Sí, hay cuatro toallas limpias en la estantería y jabón de sobra.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué encuentran en el baño?',
+        options: ['Falta jabón', 'Cuatro toallas limpias y jabón de sobra', 'Solo dos toallas'],
+        answer: 1,
+        explain: 'Mark dice: "there are four fresh towels on the shelf, and plenty of soap."'
+      },
+    },
+    challenge: 'Describe tu habitación o lugar de trabajo ahora mismo diciendo 4 frases con "There is / There are".',
+  },
+  {
+    day: 25, month: 1, week: 4, level: 'A2',
+    title: 'Preposiciones de tiempo y lugar (in, on, at)',
+    focus: 'Dejar de dudar entre in, on y at al hablar de fechas, horas y sitios',
+    grammar: {
+      topic: 'El triángulo IN / ON / AT',
+      rule: 'Visualiza una pirámide invertida: IN (lo más grande: meses, años, países, habitaciones), ON (medio: días concretos, fechas, superficies, calles), AT (punto exacto: horas, direcciones exactas, at home/work).',
+      pattern: 'IN May / 2026 / Spain | ON Monday / May 5th / the desk | AT 8:30 / work / home',
+      contrast: [
+        { bad: 'See you in Monday!', good: 'See you on Monday!', note: 'Los días de la semana siempre van con "on".' },
+        { bad: 'I’m in home right now.', good: 'I’m at home right now.', note: 'At home / at work / at school.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Completa: "My birthday is ___ October, ___ the 14th, ___ seven p.m."',
+          options: ['on / in / at', 'in / on / at', 'at / on / in'],
+          answer: 1,
+          explain: 'Mes (in October) → fecha exacta (on the 14th) → hora (at seven p.m.).',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Nos vemos el viernes a las cinco en la oficina."',
+          targetEn: 'See you on Friday at five at the office.',
+          distractors: ['in', 'to', 'the'],
+          explain: 'Día (on Friday) + hora (at five) + lugar puntual (at the office).',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd25_v1', en: 'In the morning / evening', es: 'Por la mañana / tarde-noche', phon: 'in de mornin', exEn: 'I study English in the morning.', exEs: 'Estudio inglés por la mañana.' },
+      { id: 'd25_v2', en: 'At night', es: 'Por la noche', phon: 'at nait', exEn: 'It gets quiet at night here.', exEs: 'Se queda muy tranquilo por la noche aquí.' },
+      { id: 'd25_v3', en: 'On time vs In time', es: 'Puntual vs justo a tiempo', phon: 'on taim / in taim', exEn: 'We arrived just in time for the flight.', exEs: 'Llegamos justo a tiempo para el vuelo.' },
+      { id: 'd25_v4', en: 'In the middle of', es: 'En medio de', phon: 'in de midol ov', exEn: 'Sorry, I’m in the middle of a call.', exEs: 'Perdón, estoy en medio de una llamada.' },
+      { id: 'd25_v5', en: 'On the way', es: 'De camino', phon: 'on de wei', exEn: 'I’m on the way to the station now.', exEs: 'Estoy de camino a la estación ahora.' },
+    ],
+    video: {
+      title: 'Confirmando una cita y envío',
+      context: 'Una cliente llama para confirmar día, hora y lugar de entrega.',
+      settingIcon: 'phone',
+      youtubeQuery: 'prepositions of time and place in on at english video',
+      lines: [
+        { spk: 'Clerk', en: 'Hello! Can we deliver your package on Tuesday morning?', es: '¡Hola! ¿Podemos entregar su paquete el martes por la mañana?' },
+        { spk: 'Nora', en: 'Actually, I’m at work on Tuesday. What about Wednesday?', es: 'La verdad es que los martes estoy en el trabajo. ¿Qué tal el miércoles?' },
+        { spk: 'Clerk', en: 'Sure! Is ten a.m. okay? We leave it at the reception desk.', es: '¡Claro! ¿Las diez de la mañana está bien? Lo dejamos en recepción.' },
+        { spk: 'Nora', en: 'Ten o’clock on Wednesday works great. Thanks!', es: 'Las diez el miércoles me va genial. ¡Gracias!' },
+      ],
+      quiz: {
+        questionEs: '¿Cuándo se hará finalmente la entrega?',
+        options: ['El martes a las 10:00', 'El miércoles a las 10:00', 'El miércoles por la tarde'],
+        answer: 1,
+        explain: 'Nora confirma: "Ten o’clock on Wednesday works great."'
+      },
+    },
+    challenge: 'Di en voz alta cuándo naciste (mes + año), a qué hora cenas y dónde estás ahora usando in, on y at.',
+  },
+  {
+    day: 26, month: 1, week: 4, level: 'A2',
+    title: 'Describir personas, cosas y el tiempo',
+    focus: 'Orden de adjetivos y el tiempo meteorológico (nunca omitir "It")',
+    grammar: {
+      topic: 'Adjetivos invariables y clima con "It"',
+      rule: 'Los adjetivos en inglés van DELANTE del sustantivo y NUNCA llevan plural ("blue cars", no "blues cars"). Para el clima usa "It’s sunny/rainy" o "It’s raining".',
+      pattern: 'Adjetivo + sustantivo | It’s + adjetivo de clima',
+      contrast: [
+        { bad: 'They are persons very nices.', good: 'They are very nice people.', note: 'Adjetivos sin plural y delante del nombre.' },
+        { bad: 'Makes very cold today.', good: 'It’s very cold today.', note: 'El clima nunca usa "make", siempre "It’s".' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Cómo dices "Hoy hace mucho calor y sol"?',
+          options: ['Today makes very hot and sun.', 'It’s really hot and sunny today.', 'Today is much hot.'],
+          answer: 1,
+          explain: 'Para el tiempo usamos "It’s + adjetivo (hot, sunny)".',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Compramos dos entradas baratas para el concierto."',
+          targetEn: 'We bought two cheap tickets for the concert.',
+          distractors: ['cheaps', 'tickets cheap', 'makes'],
+          explain: 'Adjetivo singular ("cheap") delante de "tickets".',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd26_v1', en: 'What’s the weather like?', es: '¿Qué tiempo hace?', phon: 'wats de weder laik', exEn: 'What’s the weather like in London today?', exEs: '¿Qué tiempo hace hoy en Londres?' },
+      { id: 'd26_v2', en: 'Chilly / Freezing', es: 'Fresquito / Helado', phon: 'chili / friisin', exEn: 'Bring a coat, it’s quite chilly outside.', exEs: 'Trae abrigo, hace bastante fresco fuera.' },
+      { id: 'd26_v3', en: 'Easy-going', es: 'Tranquilo / fácil de tratar', phon: 'isi-gouin', exEn: 'Our new manager is very easy-going.', exEs: 'Nuestro nuevo jefe es muy cercano y tranquilo.' },
+      { id: 'd26_v4', en: 'Reliable', es: 'Fiable / de confianza', phon: 'rilaia-bol', exEn: 'It’s an old car, but super reliable.', exEs: 'Es un coche viejo, pero súper fiable.' },
+      { id: 'd26_v5', en: 'Brand new', es: 'Completamente nuevo / a estrenar', phon: 'brand niu', exEn: 'This is a brand new app for iPhone.', exEs: 'Esta es una app totalmente nueva para iPhone.' },
+    ],
+    video: {
+      title: 'Charla de ascensor sobre el clima y un compañero',
+      context: 'Dos compañeros hablan del tiempo y del nuevo fichaje del equipo.',
+      settingIcon: 'office',
+      youtubeQuery: 'describing weather and personality adjectives english video',
+      lines: [
+        { spk: 'Paul', en: 'Morning! What’s the weather like outside? Still rainy?', es: '¡Buenos días! ¿Qué tiempo hace fuera? ¿Sigue lloviendo?' },
+        { spk: 'Sara', en: 'Not anymore, it’s sunny now, though a bit chilly.', es: 'Ya no, ahora hace sol, aunque algo fresco.' },
+        { spk: 'Paul', en: 'Good to know! By the way, have you met our new colleague David?', es: '¡Bien saberlo! Por cierto, ¿has conocido a nuestro nuevo compañero David?' },
+        { spk: 'Sara', en: 'Yes! He seems really friendly and very reliable.', es: '¡Sí! Parece muy simpático y muy de fiar.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué tiempo hace ahora mismo fuera según Sara?',
+        options: ['Llueve fuerte', 'Hace sol pero algo fresco', 'Hace mucho calor'],
+        answer: 1,
+        explain: 'Dice: "it’s sunny now, though a bit chilly."'
+      },
+    },
+    challenge: 'Mira por la ventana y describe en voz alta el tiempo de hoy + describe a una persona cercana con 3 adjetivos.',
+  },
+  {
+    day: 27, month: 1, week: 4, level: 'A2',
+    title: 'Objetos indirectos y pronombres (me, him, her, them)',
+    focus: 'Sustituir personas y cosas en la conversación rápida sin repetir nombres',
+    grammar: {
+      topic: 'Object Pronouns y Tell vs Say',
+      rule: 'Detrás de un verbo o preposición nunca va "I, he, she, they", sino "me, him, her, it, us, them". Y recuerda: "TELL me" (siempre persona detrás) vs "SAY that" (sin persona directa, o "say to me").',
+      pattern: 'Verbo / Preposición + me / you / him / her / it / us / them',
+      contrast: [
+        { bad: 'Tell to me the truth.', good: 'Tell me the truth.', note: '"Tell" va directo a la persona sin "to".' },
+        { bad: 'She said me hello.', good: 'She said hello to me.', note: 'Con "say" no pones la persona pegada detrás.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la opción correcta:',
+          options: ['Can you send I the file?', 'Can you send me the file?', 'Said me when you arrive.'],
+          answer: 1,
+          explain: 'Detrás del verbo va "me" (pronombre objeto).',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Diles que los llamo más tarde."',
+          targetEn: 'Tell them I will call them later.',
+          distractors: ['they', 'say', 'to'],
+          explain: 'Tell + them (sin "to") + call + them.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd27_v1', en: 'Send it to me', es: 'Envíamelo', phon: 'send it tu mi', exEn: 'When the invoice is ready, send it to me.', exEs: 'Cuando la factura esté lista, envíamela.' },
+      { id: 'd27_v2', en: 'Tell me about it', es: 'Cuéntame / ya lo creo', phon: 'tel mi abaut it', exEn: 'Work was crazy today. — Tell me about it!', exEs: 'El trabajo fue una locura hoy. — ¡Dímelo a mí!' },
+      { id: 'd27_v3', en: 'Wait for us', es: 'Espéranos', phon: 'weit for as', exEn: 'Don’t leave yet, wait for us at the door.', exEs: 'No salgas todavía, espéranos en la puerta.' },
+      { id: 'd27_v4', en: 'Give him a call', es: 'Llámalo (a él)', phon: 'guiv jim a kol', exEn: 'If he isn’t here, give him a call.', exEs: 'Si no está aquí, dale un toque.' },
+      { id: 'd27_v5', en: 'With them', es: 'Con ellos/as', phon: 'wid dem', exEn: 'I’m having dinner with them tonight.', exEs: 'Ceno con ellos esta noche.' },
+    ],
+    video: {
+      title: 'Coordinando un encargo entre compañeros',
+      context: 'Dos personas gestionan un envío y un documento para un cliente.',
+      settingIcon: 'office',
+      youtubeQuery: 'english object pronouns tell vs say conversation video',
+      lines: [
+        { spk: 'Ana', en: 'Did Carlos send you the report this morning?', es: '¿Te envió Carlos el informe esta mañana?' },
+        { spk: 'Hugo', en: 'No, he told me he needs ten more minutes to finish it.', es: 'No, me dijo que necesita diez minutos más para terminarlo.' },
+        { spk: 'Ana', en: 'Okay, when he sends it to you, please forward it to us.', es: 'Vale, cuando te lo envíe, por favor reenvíanoslo.' },
+        { spk: 'Hugo', en: 'Sure! I’ll also give him a quick call right now.', es: '¡Claro! También le haré una llamada rápida ahora mismo.' },
+      ],
+      quiz: {
+        questionEs: '¿Qué necesita Carlos según Hugo?',
+        options: ['Una dirección nueva', 'Diez minutos más para acabar el informe', 'Hablar con Ana'],
+        answer: 1,
+        explain: 'Hugo dice: "he told me he needs ten more minutes to finish it."'
+      },
+    },
+    challenge: 'Transforma 3 frases mentales sustituyendo nombres propios por him, her, it y them.',
+  },
+  {
+    day: 28, month: 1, week: 4, level: 'A2',
+    title: 'Conectores de conversación y relleno natural',
+    focus: 'Ganar tiempo al pensar en inglés sin quedarte en blanco ni usar "eh..."',
+    grammar: {
+      topic: 'Conversational Fillers (Muletillas útiles)',
+      rule: 'Los nativos ganan segundos para pensar usando pequeñas frases puente: "Well...", "Let me think...", "Actually...", "To be honest...", "You know...". Úsalas para sonar fluido mientras construyes la frase.',
+      pattern: 'Actually / Well / Let me see + frase principal',
+      contrast: [
+        { bad: 'Actualmente I live in Madrid. (usando actually)', good: 'Currently I live in Madrid.', note: 'Falso amigo: "actually" = en realidad / de hecho, NO actualmente.' },
+        { bad: '(Silencio incómodo de 5 seg)', good: 'Well, let me think for a second...', note: 'Gana tiempo con naturalidad.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: '¿Qué significa realmente "Actually, I prefer tea"?',
+          options: ['Actualmente prefiero el té.', 'En realidad / de hecho, prefiero el té.', 'Habitualmente prefiero el té.'],
+          answer: 1,
+          explain: '"Actually" significa "en realidad / de hecho" (para corregir o precisar algo).',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Para ser sincero, no estoy seguro."',
+          targetEn: "To be honest, I'm not sure.",
+          distractors: ['actually', 'have', 'know'],
+          explain: '"To be honest" = para ser sincero/a.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd28_v1', en: 'To be honest', es: 'Para ser sincero/a', phon: 'tu bi ónest', exEn: 'To be honest, I need a bit more practice.', exEs: 'Para ser sincero, necesito un poco más de práctica.' },
+      { id: 'd28_v2', en: 'Let me think', es: 'Déjame pensar', phon: 'let mi zink', exEn: 'Let me think... yes, I know that place.', exEs: 'Déjame pensar... sí, conozco ese sitio.' },
+      { id: 'd28_v3', en: 'The thing is...', es: 'La cuestión es que...', phon: 'de zing is', exEn: 'The thing is, we don’t have much time.', exEs: 'La cuestión es que no tenemos mucho tiempo.' },
+      { id: 'd28_v4', en: 'In other words', es: 'En otras palabras', phon: 'in oder werds', exEn: 'In other words, it’s much easier now.', exEs: 'En otras palabras, ahora es mucho más fácil.' },
+      { id: 'd28_v5', en: 'What about you?', es: '¿Y tú? / ¿Qué opinas tú?', phon: 'wat abaut iu', exEn: 'I’m having the soup. What about you?', exEs: 'Yo tomo la sopa. ¿Y tú?' },
+    ],
+    video: {
+      title: 'Opinando sobre un plan de fin de semana',
+      context: 'Dos amigos deciden si viajar a la playa o quedarse en la ciudad.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'english conversation fillers sound more natural video',
+      lines: [
+        { spk: 'Dan', en: 'So, do you want to drive to the coast on Saturday?', es: 'Bueno, ¿quieres ir en coche a la costa el sábado?' },
+        { spk: 'Lia', en: 'Well, to be honest, the weather forecast looks rainy.', es: 'Bueno, para ser sincera, el pronóstico del tiempo pinta lluvioso.' },
+        { spk: 'Dan', en: 'Really? Let me think... what about visiting the science museum instead?', es: '¿En serio? Déjame pensar... ¿qué tal visitar el museo de ciencias en su lugar?' },
+        { spk: 'Lia', en: 'Actually, that’s a great idea! And we can grab lunch nearby.', es: '¡De hecho, es una gran idea! Y podemos comer algo cerca.' },
+      ],
+      quiz: {
+        questionEs: '¿Por qué duda Lia de ir a la costa?',
+        options: ['Porque el coche no funciona', 'Porque el pronóstico da lluvia', 'Porque trabaja el sábado'],
+        answer: 1,
+        explain: 'Dice: "the weather forecast looks rainy."'
+      },
+    },
+    challenge: 'Grábate respondiendo a "¿Why are you learning English?" usando al menos 2 muletillas (Well, To be honest, Actually).',
+  },
+  {
+    day: 29, month: 1, week: 4, level: 'A2',
+    title: 'Simulacro de escucha y habla (Mes 1)',
+    focus: 'Integrar todo el Mes 1 en una escena continua sin subtítulos en la primera pasada',
+    grammar: {
+      topic: 'Síntesis Mes 1: Presente, Modales, Lugar y Tiempo',
+      rule: 'Antes de entrar al Mes 2 (pasado y futuro), asegúrate de clavar las 4 bases: sujeto siempre presente, do/does para preguntar en rutina, am/is/are + -ing para ahora mismo, y can/would like para pedir.',
+      pattern: 'Presente simple | Presente continuo | Can/Could | There is/are',
+      contrast: [
+        { bad: 'Today I work at home because is raining.', good: 'Today I’m working from home because it’s raining.', note: 'Continuo temporal + "It’s" para el clima.' },
+        { bad: 'There have three buses.', good: 'There are three buses.', note: 'Existencia siempre con There is / There are.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la frase perfecta de nivel A2 inicial:',
+          options: [
+            'I’m staying at a nice hotel across from the station.',
+            'I staying in a nice hotel opposite to station.',
+            'I stay at nice hotel across of station.',
+          ],
+          answer: 0,
+          explain: 'I’m staying (temporal) + at a hotel + across from the station.',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Disculpe, ¿hay alguna farmacia abierta por aquí cerca?"',
+          targetEn: 'Excuse me, is there an open pharmacy nearby?',
+          distractors: ['are', 'a', 'have'],
+          explain: 'Is there + an ("open" empieza por vocal) + pharmacy nearby?',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd29_v1', en: 'As soon as possible', es: 'Lo antes posible', phon: 'as sun as pósibol', exEn: 'Please reply as soon as possible.', exEs: 'Por favor responda lo antes posible.' },
+      { id: 'd29_v2', en: 'Make a reservation', es: 'Hacer una reserva', phon: 'meik a reservéishon', exEn: 'I’d like to make a reservation for Friday.', exEs: 'Me gustaría hacer una reserva para el viernes.' },
+      { id: 'd29_v3', en: 'How do I get to...?', es: '¿Cómo llego a...?', phon: 'jau du ai get tu', exEn: 'Excuse me, how do I get to the city center?', exEs: 'Disculpe, ¿cómo llego al centro?' },
+      { id: 'd29_v4', en: 'I’m running late', es: 'Llego tarde / voy con retraso', phon: 'aim ranin leit', exEn: 'Sorry, I’m running ten minutes late!', exEs: '¡Perdón, voy diez minutos tarde!' },
+      { id: 'd29_v5', en: 'Count me in!', es: '¡Cuenta conmigo!', phon: 'kaunt mi in', exEn: 'Dinner at eight? Count me in!', exEs: '¿Cena a las ocho? ¡Cuenta conmigo!' },
+    ],
+    video: {
+      title: 'Día completo de viaje: hotel, ruta y café',
+      context: 'Un viajero coordina su llegada y pide recomendaciones en recepción.',
+      settingIcon: 'travel',
+      youtubeQuery: 'travel english conversation hotel directions cafe a2 video',
+      lines: [
+        { spk: 'Guest', en: 'Hi! I’m running a bit late, is my reservation still valid?', es: '¡Hola! Voy un poco tarde, ¿sigue siendo válida mi reserva?' },
+        { spk: 'Clerk', en: 'Of course! Your room is ready, and there’s a great café right across the street.', es: '¡Por supuesto! Su habitación está lista y hay una cafetería genial enfrente.' },
+        { spk: 'Guest', en: 'Awesome, thanks! What time does breakfast start tomorrow?', es: '¡Genial, gracias! ¿A qué hora empieza el desayuno mañana?' },
+        { spk: 'Clerk', en: 'At seven a.m. Oh, and take an umbrella — it’s starting to rain!', es: 'A las siete de la mañana. Ah, y coja paraguas — ¡está empezando a llover!' },
+      ],
+      quiz: {
+        questionEs: '¿Qué recomendación práctica le da el recepcionista al final?',
+        options: ['Reservar mesa para cenar', 'Coger paraguas porque empieza a llover', 'Bajar a desayunar a las ocho'],
+        answer: 1,
+        explain: 'Le avisa: "take an umbrella — it’s starting to rain!"'
+      },
+    },
+    challenge: 'Ve a la pestaña Vídeos y haz el método de las 3 pasadas con tu propio tema o un vídeo de VOA Learning English.',
+  },
+  {
+    day: 30, month: 1, week: 4, level: 'A2',
+    title: 'Evaluación Final Mes 1 · Listo para el Mes 2',
+    focus: 'Comprobar tu salto de A1 a A2 y activar el iPhone/iPad en inglés',
+    grammar: {
+      topic: 'Gran Repaso Mes 1 (Días 1–30)',
+      rule: '¡Primer tercio completado! Ya controlas 150 expresiones esenciales, presente simple y continuo, modales de cortesía, preguntas QUASM y preposiciones. A partir de mañana das el salto al pasado y el futuro.',
+      pattern: 'To Be | Present Simple | Present Continuous | Modals | There is/are',
+      contrast: [
+        { bad: 'She don’t can come today.', good: 'She can’t come today.', note: 'Can no usa don’t.' },
+        { bad: 'Where are you going now? — I go to home.', good: 'Where are you going now? — I’m going home.', note: 'Sin "to" delante de "home" en movimiento.' },
+      ],
+      exercises: [
+        {
+          type: 'choice',
+          question: 'Elige la respuesta correcta: "Why ___ he wearing a suit today?"',
+          options: ['does', 'is', 'has'],
+          answer: 1,
+          explain: 'Verbo en -ing ("wearing") necesita el auxiliar To Be ("is").',
+        },
+        {
+          type: 'build',
+          promptEs: 'Construye: "Ahora mismo voy camino a casa."',
+          targetEn: "Right now I'm going home.",
+          distractors: ['to', 'go', 'at'],
+          explain: '"Go home" nunca lleva "to" en medio.',
+        },
+      ],
+    },
+    vocab: [
+      { id: 'd30_v1', en: 'Go home', es: 'Ir a casa (sin "to")', phon: 'gou joum', exEn: 'I’m tired, let’s go home.', exEs: 'Estoy cansado, vámonos a casa.' },
+      { id: 'd30_v2', en: 'Get back to...', es: 'Volver a / responder a', phon: 'get bak tu', exEn: 'I’ll get back to you this afternoon.', exEs: 'Te respondo esta tarde.' },
+      { id: 'd30_v3', en: 'Keep going!', es: '¡Sigue adelante!', phon: 'kiip gouin', exEn: 'Thirty days done — keep going!', exEs: 'Treinta días hechos — ¡sigue adelante!' },
+      { id: 'd30_v4', en: 'Step by step', es: 'Paso a paso', phon: 'step bai step', exEn: 'Fluency comes step by step.', exEs: 'La fluidez llega paso a paso.' },
+      { id: 'd30_v5', en: 'Proud of myself', es: 'Orgulloso/a de mí', phon: 'praud ov maiself', exEn: 'You should feel proud of your progress.', exEs: 'Deberías sentirte orgulloso de tu progreso.' },
+    ],
+    video: {
+      title: 'Balance del primer mes de aprendizaje',
+      context: 'Dos estudiantes celebran completar los primeros 30 días.',
+      settingIcon: 'cafe',
+      youtubeQuery: 'english speaking milestone reflection conversation video',
+      lines: [
+        { spk: 'Alex', en: 'Can you believe it’s already day thirty?', es: '¿Te puedes creer que ya sea el día treinta?' },
+        { spk: 'Nora', en: 'I know! At first I couldn’t order a coffee without freezing.', es: '¡Ya ves! Al principio no podía pedir un café sin quedarme en blanco.' },
+        { spk: 'Alex', en: 'And now we’re understanding whole dialogues without subtitles!', es: '¡Y ahora entendemos diálogos enteros sin subtítulos!' },
+        { spk: 'Nora', en: 'Step by step! Tomorrow we start talking about the past — keep going!', es: '¡Paso a paso! Mañana empezamos a hablar del pasado — ¡a seguir!' },
+      ],
+      quiz: {
+        questionEs: '¿Qué nota Nora que ha mejorado respecto al día 1?',
+        options: ['Ya escribe novelas', 'Antes se bloqueaba pidiendo un café y ahora entiende diálogos sin subtítulos', 'Ya no necesita repasar vocabulario'],
+        answer: 1,
+        explain: 'Destacan que ahora entienden diálogos completos sin subtítulos.'
+      },
+    },
+    challenge: 'Hito Mes 1: Pon el idioma de Siri o de una app que uses mucho en inglés durante la próxima semana.',
+  },
+];
+

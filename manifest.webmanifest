@@ -1,0 +1,31 @@
+{
+  "name": "English 90 · Inglés en 3 Meses",
+  "short_name": "English 90",
+  "description": "Programa estructurado de 90 días para iPhone y iPad: Gramática, Vocabulario SRS y Escucha con Vídeos.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0A84FF",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

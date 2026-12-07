@@ -1,0 +1,13 @@
+{
+  "name": "english-90",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Programa de inglés en 3 meses (90 días) para iPhone y iPad con Gramática, Vocabulario SRS y Escucha con Vídeos.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "dependencies": {
+    "kokoro-js": "^1.2.1"
+  }
+}
