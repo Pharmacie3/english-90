@@ -164,7 +164,7 @@ function renderApp() {
 
       <div class="sidebar-foot">
         <button type="button" class="btn btn-soft btn-full" data-action="open-settings">
-          ${getVoiceEngineInfo().available ? '🎙️ Voz HD' : '🔊 Voz'} ${appState.settings.accent === 'en-GB' ? 'UK' : 'US'} · Sync iPhone/iPad
+          ${getVoiceEngineInfo(appState.settings.accent).available ? '🎙️ Voz HD' : '🔊 Voz'} ${appState.settings.accent === 'en-GB' ? 'UK' : 'US'} · Sync iPhone/iPad
         </button>
       </div>
     </aside>
@@ -177,7 +177,7 @@ function renderApp() {
         </div>
         <div class="mt-badges">
           <span class="top-chip flame">${ICONS.flame} ${streak}</span>
-          <button type="button" class="top-chip" data-action="open-settings">${getVoiceEngineInfo().available ? '🎙️ HD' : '🔊'} ${appState.settings.accent === 'en-GB' ? 'UK' : 'US'} · ${appState.settings.rate}x</button>
+          <button type="button" class="top-chip" data-action="open-settings">${getVoiceEngineInfo(appState.settings.accent).available ? '🎙️ HD' : '🔊'} ${appState.settings.accent === 'en-GB' ? 'UK' : 'US'} · ${appState.settings.rate}x</button>
         </div>
       </header>
 
@@ -401,6 +401,7 @@ function handleAction(el) {
         accent,
         rate,
         role: idx % 2 === 0 ? 'a' : 'b',
+        onError: () => showToast('Activa el volumen o toca el botón de nuevo para oír la frase.'),
       });
       break;
     }

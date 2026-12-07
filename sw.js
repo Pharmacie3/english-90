@@ -1,4 +1,4 @@
-const CACHE_NAME = 'english90-v5';
+const CACHE_NAME = 'english90-v6';
 
 const APP_ASSETS = [
   './',

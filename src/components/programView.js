@@ -139,7 +139,7 @@ function renderMethodGuide() {
 function renderSettings(appState, ui) {
   const { settings } = appState;
   const transferCode = encodeTransferCode(appState);
-  const engine = getVoiceEngineInfo();
+  const engine = getVoiceEngineInfo(settings.accent);
 
   return `
     <div class="pillar-grid">
@@ -148,11 +148,11 @@ function renderSettings(appState, ui) {
         <div class="setting-row">
           <div>
             <strong>Motor de voz activo</strong>
-            <div class="muted">${engine.staticReady
+            <div class="muted">${engine.staticForAccent
               ? 'Voz Británica Neuronal HD pregrabada (Inglaterra femenino/masculino, funciona 100 % en iPhone/iPad sin servidor).'
               : engine.available
                 ? 'Voz Neuronal HD en vivo (servidor local Mac, voz femenina y masculina).'
-                : 'Voz integrada del dispositivo (iOS / navegador).'}</div>
+                : 'Voz integrada del dispositivo (para voz HD sin servidor usa inglés UK).'}</div>
           </div>
           <span class="pill ${engine.available ? 'pill-green' : 'pill-blue'}">${engine.available ? '🎙️ Neuronal HD' : '🔊 Navegador'}</span>
         </div>

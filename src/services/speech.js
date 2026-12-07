@@ -136,10 +136,12 @@ export function buildNeuralTtsUrl(text, accent = 'en-GB', role = 'default') {
   return `./api/tts?${params.toString()}`;
 }
 
-export function getVoiceEngineInfo() {
+export function getVoiceEngineInfo(accent = 'en-GB') {
+  const staticForAccent = Boolean(neuralState.staticReady && accent === 'en-GB');
   return {
     ...neuralState,
-    available: Boolean(neuralState.available || neuralState.staticReady),
+    available: Boolean(neuralState.available || staticForAccent),
+    staticForAccent,
   };
 }
 
@@ -166,18 +168,21 @@ export async function checkNeuralTtsStatus() {
 
   let serverAvailable = false;
   let serverReady = false;
-  try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 1400);
-    const res = await fetch('./api/tts/status', { signal: controller.signal, cache: 'no-store' });
-    clearTimeout(timer);
-    if (res.ok) {
-      const data = await res.json();
-      serverAvailable = Boolean(data.available);
-      serverReady = Boolean(data.ready);
+  const isStaticHost = typeof location !== 'undefined' && location.hostname.endsWith('github.io');
+  if (!isStaticHost) {
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 1400);
+      const res = await fetch('./api/tts/status', { signal: controller.signal, cache: 'no-store' });
+      clearTimeout(timer);
+      if (res.ok) {
+        const data = await res.json();
+        serverAvailable = Boolean(data.available);
+        serverReady = Boolean(data.ready);
+      }
+    } catch {
+      // Entorno estático sin servidor Node
     }
-  } catch {
-    // Entorno estático (GitHub Pages) sin servidor Node
   }
 
   neuralState = {
@@ -371,6 +376,20 @@ export function playDialogueSequence(
       }, pauseMs);
     };
 
+    const fallbackLine = () => {
+      if (token !== activeSequenceToken) return;
+      speakWithBrowserFallback(line.en, {
+        accent,
+        rate,
+        pitch: idx % 2 === 0 ? 1.04 : 0.94,
+        onEnd: scheduleNext,
+        onError: () => {
+          if (onError) onError('No se pudo reproducir el audio; comprueba el volumen o toca de nuevo.');
+          else if (onComplete) onComplete();
+        },
+      });
+    };
+
     const lineSrc = audio ? resolveAudioSrc(line.en, accent, role) : null;
     if (lineSrc && audio) {
       // Precarga la línea siguiente en caché del navegador mientras suena la actual
@@ -385,40 +404,16 @@ export function playDialogueSequence(
       applyPlaybackRate(audio, rate);
       audio.onloadedmetadata = () => applyPlaybackRate(audio, rate);
       audio.onended = scheduleNext;
-      audio.onerror = () => {
-        if (token !== activeSequenceToken) return;
-        speakWithBrowserFallback(line.en, {
-          accent,
-          rate,
-          pitch: idx % 2 === 0 ? 1.04 : 0.94,
-          onEnd: scheduleNext,
-          onError: () => { if (onComplete) onComplete(); },
-        });
-      };
+      audio.onerror = fallbackLine;
 
       const p = audio.play();
       if (p && typeof p.catch === 'function') {
-        p.catch(() => {
-          if (token !== activeSequenceToken) return;
-          speakWithBrowserFallback(line.en, {
-            accent,
-            rate,
-            pitch: idx % 2 === 0 ? 1.04 : 0.94,
-            onEnd: scheduleNext,
-            onError: () => { if (onComplete) onComplete(); },
-          });
-        });
+        p.catch(fallbackLine);
       }
       return;
     }
 
-    speakWithBrowserFallback(line.en, {
-      accent,
-      rate,
-      pitch: idx % 2 === 0 ? 1.04 : 0.94,
-      onEnd: scheduleNext,
-      onError: () => { if (onComplete) onComplete(); },
-    });
+    fallbackLine();
   };
 
   playIndex(startIndex);
@@ -487,12 +482,12 @@ export async function createAudioRecorder() {
 }
 
 /**
- * Escucha una frase hablada usando Web Speech Recognition (si iOS/Safari lo habilita).
+ * Escucha una frase hablada usando Web Speech Recognition con límite de 8s para no bloquear la UI.
  */
 export function recognizeEnglishOnce(accent = 'en-GB') {
   return new Promise((resolve, reject) => {
     if (!isRecognitionSupported()) {
-      reject(new Error('El dictado automático no está disponible aquí; usa la autograbación para escucharte.'));
+      reject(new Error('El dictado automático no está disponible aquí; usa "Grabar mi voz" para escucharte.'));
       return;
     }
     const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -501,13 +496,33 @@ export function recognizeEnglishOnce(accent = 'en-GB') {
     rec.interimResults = false;
     rec.maxAlternatives = 1;
 
+    let settled = false;
+    const finish = (fn, val) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeoutId);
+      fn(val);
+    };
+
+    const timeoutId = setTimeout(() => {
+      try { rec.abort(); } catch { /* noop */ }
+      finish(reject, new Error('El dictado automático no recibió audio aquí; usa "Grabar mi voz".'));
+    }, 8000);
+
     rec.onresult = (event) => {
       const transcript = event.results?.[0]?.[0]?.transcript || '';
-      resolve(transcript);
+      finish(resolve, transcript);
     };
     rec.onerror = (event) => {
-      reject(new Error(event?.error === 'not-allowed' ? 'Permiso de micrófono denegado.' : 'No se pudo captar la voz; prueba de nuevo.'));
+      finish(reject, new Error(event?.error === 'not-allowed' ? 'Permiso de micrófono denegado.' : 'No se pudo captar la voz; prueba "Grabar mi voz".'));
     };
-    rec.start();
+    rec.onend = () => {
+      finish(reject, new Error('No se detectó voz; intenta hablar más cerca o usa "Grabar mi voz".'));
+    };
+    try {
+      rec.start();
+    } catch {
+      finish(reject, new Error('No se pudo iniciar el dictado en este navegador.'));
+    }
   });
 }

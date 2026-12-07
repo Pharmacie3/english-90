@@ -240,14 +240,18 @@ export function parseImportPayload(text) {
   const raw = String(text || '').trim();
   if (!raw) throw new Error('El contenido está vacío.');
   let parsed;
-  if (raw.startsWith('ENG90:')) {
-    const b64 = raw.slice(6).trim();
-    const bin = atob(b64);
-    const bytes = new Uint8Array(bin.length);
-    for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
-    parsed = JSON.parse(new TextDecoder().decode(bytes));
-  } else {
-    parsed = JSON.parse(raw);
+  try {
+    if (raw.startsWith('ENG90:')) {
+      const b64 = raw.slice(6).trim();
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+      parsed = JSON.parse(new TextDecoder().decode(bytes));
+    } else {
+      parsed = JSON.parse(raw);
+    }
+  } catch {
+    throw new Error('El código o archivo no corresponde a una copia válida de English 90.');
   }
   if (!parsed || typeof parsed !== 'object' || !('currentDay' in parsed)) {
     throw new Error('Formato de copia no reconocido.');

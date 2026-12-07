@@ -13,7 +13,7 @@ export function renderVideoStage(dayObj, appState, uiVideo) {
   const isPlaying = Boolean(uiVideo.playing);
   const subMode = uiVideo.subtitleMode || 'en'; // 'none' | 'en' | 'both'
   const progressPct = ((idx + (isPlaying ? 0.5 : 1)) / video.lines.length) * 100;
-  const engine = getVoiceEngineInfo();
+  const engine = getVoiceEngineInfo(appState.settings.accent);
 
   const speakers = [...new Set(video.lines.map((l) => l.spk))];
   const spkA = speakers[0] || 'Speaker 1';
