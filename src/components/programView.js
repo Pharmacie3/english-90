@@ -212,6 +212,22 @@ function renderSettings(appState, ui) {
             `).join('')}
           </div>
         </div>
+
+        ${engine.staticReady ? `
+          <div class="setting-row">
+            <div>
+              <strong>Modo sin internet (avión / metro)</strong>
+              <div class="muted">${ui.offlineAudioDone
+                ? `✓ Los ${ui.offlineAudioTotal || engine.staticCount} audios británicos están guardados en este dispositivo.`
+                : ui.offlineDownloading
+                  ? `Descargando audios HD: ${ui.offlineAudioDoneCount || 0} / ${ui.offlineAudioTotal || engine.staticCount}...`
+                  : `Descarga de una vez los ${engine.staticCount} audios (~19 MB) para usar toda la app sin conexión.`}</div>
+            </div>
+            <button type="button" class="btn ${ui.offlineAudioDone ? 'btn-success' : 'btn-primary'}" data-action="download-offline-audio" ${ui.offlineDownloading ? 'disabled' : ''}>
+              ${ui.offlineAudioDone ? '✓ Listo offline' : ui.offlineDownloading ? 'Descargando...' : '📥 Guardar offline'}
+            </button>
+          </div>
+        ` : ''}
       </div>
 
       <div class="card">

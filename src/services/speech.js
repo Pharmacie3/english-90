@@ -142,7 +142,46 @@ export function getVoiceEngineInfo(accent = 'en-GB') {
     ...neuralState,
     available: Boolean(neuralState.available || staticForAccent),
     staticForAccent,
+    staticCount: staticKeys.size,
   };
+}
+
+/**
+ * Descarga y guarda en CacheStorage los 1.563 MP3 británicos para uso 100 % sin internet.
+ */
+export async function cacheAllStaticAudioOffline(onProgress) {
+  if (!staticKeys.size || typeof fetch !== 'function') {
+    throw new Error('Los audios estáticos no están disponibles.');
+  }
+  const keys = [...staticKeys];
+  const hasCacheApi = typeof caches !== 'undefined';
+  const cache = hasCacheApi ? await caches.open('english90-audio-v1') : null;
+
+  let done = 0;
+  const batchSize = 12;
+  for (let i = 0; i < keys.length; i += batchSize) {
+    const batch = keys.slice(i, i + batchSize);
+    await Promise.all(
+      batch.map(async (key) => {
+        const relUrl = `./audio/${key}.mp3`;
+        const absUrl = new URL(relUrl, window.location.href).href;
+        if (cache) {
+          const already = await cache.match(absUrl);
+          if (already) {
+            done += 1;
+            return;
+          }
+        }
+        const resp = await fetch(absUrl);
+        if (resp && resp.status === 200 && cache) {
+          await cache.put(absUrl, resp.clone());
+        }
+        done += 1;
+      })
+    );
+    if (onProgress) onProgress(done, keys.length);
+  }
+  return done;
 }
 
 /**

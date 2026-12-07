@@ -22,6 +22,7 @@ import {
   checkNeuralTtsStatus,
   prefetchDayAudio,
   getVoiceEngineInfo,
+  cacheAllStaticAudioOffline,
 } from './services/speech.js';
 import { renderTodayView } from './components/todayView.js';
 import { renderGrammarView, renderGrammarCardsList } from './components/grammarView.js';
@@ -58,6 +59,10 @@ const ui = {
   localVideoRate: 1.0,
   programSub: 'map',
   importCodeText: '',
+  offlineDownloading: false,
+  offlineAudioDone: false,
+  offlineAudioDoneCount: 0,
+  offlineAudioTotal: 0,
   video: {
     playing: false,
     shadowing: false,
@@ -620,6 +625,33 @@ function handleAction(el) {
         settings: { ...appState.settings, dailyGoalMin: Number(el.dataset.goal) },
       });
       renderApp();
+      break;
+    }
+
+    case 'download-offline-audio': {
+      if (ui.offlineDownloading) return;
+      ui.offlineDownloading = true;
+      ui.offlineAudioDone = false;
+      ui.offlineAudioDoneCount = 0;
+      renderApp();
+      cacheAllStaticAudioOffline((done, total) => {
+        ui.offlineAudioDoneCount = done;
+        ui.offlineAudioTotal = total;
+        renderApp();
+      })
+        .then((total) => {
+          ui.offlineDownloading = false;
+          ui.offlineAudioDone = true;
+          ui.offlineAudioDoneCount = total;
+          ui.offlineAudioTotal = total;
+          showToast(`✓ ${total} audios guardados para usar sin internet`);
+          renderApp();
+        })
+        .catch(() => {
+          ui.offlineDownloading = false;
+          showToast('No se pudieron descargar todos los audios; comprueba tu conexión.');
+          renderApp();
+        });
       break;
     }
 
